@@ -1,0 +1,35 @@
+{
+  "simulator_version": "v1.1",
+  "n_pilot_records": 20,
+  "record_reject_rate": 0.95,
+  "n_records_pass": 1,
+  "C1_pass_(>=18/20)": false,
+  "stop_rule_triggered_(reject>=0.5)": true,
+  "R_obs_median": 2.4282678053506714,
+  "rmse_median_uV": 1.8081108233615741,
+  "noise_sd_of_mean_median_uV": 0.7018320398751363,
+  "n_boot": 100,
+  "n_starts": 8,
+  "prior_scale": 3.0,
+  "meta": {
+    "timestamp_utc": "2026-11-23T09:07:33.588409+00:00",
+    "python": "3.12.9 (tags/v3.12.9:fdb8142, Feb  4 2025, 15:27:58) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "git_commit": "no git repo",
+    "seed": 101,
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "torch": "2.5.1+cu121",
+      "sbi": "not installed",
+      "xgboost": "3.4.1"
+    },
+    "config": {
+      "n_boot": 100,
+      "n_starts": 8,
+      "prior_scale": 3.0
+    }
+  }
+}

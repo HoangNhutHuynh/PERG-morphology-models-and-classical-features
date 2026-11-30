@@ -1,0 +1,42 @@
+{
+  "M": 4,
+  "lambda_a": 0.01,
+  "lambda_b": 0.001,
+  "mean_err": 1.3152391865352138,
+  "err_identity": 0.8688709486432011,
+  "median_reg_share": 0.07500338226668635,
+  "n_pilot_records": 17,
+  "criterion": "cross-phase LE2 prediction (label-free)",
+  "freeze": "commit + git tag iota-v1.0 after this step",
+  "meta": {
+    "timestamp_utc": "2026-11-23T11:19:17.748141+00:00",
+    "python": "3.12.9 (tags/v3.12.9:fdb8142, Feb  4 2025, 15:27:58) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "git_commit": "058c27647fb1f18e7eb47de553769c599a3958fc",
+    "seed": 111,
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "torch": "2.5.1+cu121",
+      "sbi": "not installed",
+      "xgboost": "3.4.1"
+    },
+    "config": {
+      "grid_M": [
+        4,
+        6,
+        8,
+        10
+      ],
+      "grid_lambda": [
+        1e-06,
+        1e-05,
+        0.0001,
+        0.001,
+        0.01
+      ]
+    }
+  }
+}

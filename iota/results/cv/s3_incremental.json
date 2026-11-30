@@ -1,0 +1,83 @@
+{
+  "chorioretinopathy birdshot type": {
+    "diff": -0.1285460992907801,
+    "ci95": [
+      -0.5252525252525252,
+      0.2214494956169331
+    ],
+    "p_perm": 0.7675,
+    "n_boot_effective": 9981
+  },
+  "cone-rod dystrophy": {
+    "diff": 0.021276595744680882,
+    "ci95": [
+      -0.00800000000000001,
+      0.05717053664129305
+    ],
+    "p_perm": 0.0496,
+    "n_boot_effective": 10000
+  },
+  "inherited optic atrophy": {
+    "diff": 0.027659574468085202,
+    "ci95": [
+      -0.07954545454545447,
+      0.16526885880077344
+    ],
+    "p_perm": 0.7408,
+    "n_boot_effective": 9999
+  },
+  "macular dystrophy": {
+    "diff": 0.04521276595744683,
+    "ci95": [
+      -0.019220288149084004,
+      0.11607142857142849
+    ],
+    "p_perm": 0.2051,
+    "n_boot_effective": 10000
+  },
+  "retinitis pigmentosa": {
+    "diff": 0.005572441742654699,
+    "ci95": [
+      -0.011945211282927195,
+      0.025578097025388866
+    ],
+    "p_perm": 0.4909,
+    "n_boot_effective": 10000
+  },
+  "stargardt disease": {
+    "diff": -0.04986702127659581,
+    "ci95": [
+      -0.1037800687285223,
+      0.009119515236536523
+    ],
+    "p_perm": 0.0568,
+    "n_boot_effective": 10000
+  },
+  "macro_mean_diff": -0.013115290442418048,
+  "meta": {
+    "timestamp_utc": "2026-11-24T05:37:15.321363+00:00",
+    "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "git_commit": "d426f324f513630c9cc2ef3784f358f8c5ec6ce1",
+    "seed": 444,
+    "packages": {
+      "numpy": "2.5.3",
+      "pandas": "3.0.5",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "torch": "2.6.0+cu124",
+      "sbi": "not installed",
+      "xgboost": "not installed"
+    },
+    "config": {
+      "tasks": [
+        "retinitis pigmentosa",
+        "macular dystrophy",
+        "stargardt disease",
+        "cone-rod dystrophy",
+        "chorioretinopathy birdshot type",
+        "inherited optic atrophy"
+      ]
+    }
+  }
+}

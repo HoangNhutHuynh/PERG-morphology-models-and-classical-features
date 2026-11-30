@@ -1,0 +1,52 @@
+{
+  "n_records": 336,
+  "n_patients": 304,
+  "n_classes_normalized": 51,
+  "n_singleton_classes": 26,
+  "n_va_missing": 19,
+  "n_pilot": 20,
+  "phases_excluded": {
+    "flatline": 0,
+    "saturation": 0
+  },
+  "sigma_pooled_uV": {
+    "RE": 0.4263898911233171,
+    "LE": 0.39989292675939236
+  },
+  "n_eyes_sigma_pooled": 98,
+  "class_counts_top": {
+    "normal": 106,
+    "retinitis pigmentosa": 47,
+    "macular dystrophy": 33,
+    "stargardt disease": 16,
+    "cone-rod dystrophy": 14,
+    "chorioretinopathy birdshot type": 12,
+    "inherited optic atrophy": 10,
+    "autoimmune retinopathy": 8,
+    "congenital stationary night blindness": 8,
+    "retinal toxicity": 7
+  },
+  "checks": {
+    "expect_304_patients": true,
+    "expect_51_classes": true,
+    "expect_20_pilot": true,
+    "sigma_all_finite_where_phases": true
+  },
+  "meta": {
+    "timestamp_utc": "2026-11-23T09:39:21.965902+00:00",
+    "python": "3.12.9 (tags/v3.12.9:fdb8142, Feb  4 2025, 15:27:58) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "git_commit": "no git repo",
+    "seed": 20261123,
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "torch": "2.5.1+cu121",
+      "sbi": "not installed",
+      "xgboost": "3.4.1"
+    },
+    "config": {}
+  }
+}
