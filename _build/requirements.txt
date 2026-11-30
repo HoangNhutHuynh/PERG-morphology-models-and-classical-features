@@ -1,0 +1,10 @@
+numpy>=2.0
+pandas>=2.0
+scipy>=1.11
+scikit-learn>=1.4
+torch>=2.1
+fdasrsf>=2.5
+matplotlib>=3.8
+# BEAM-PERG NPE steps only (02 to 06)
+sbi>=0.22
+xgboost>=2.0

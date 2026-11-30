@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "PERG-IOBA morphology models: BEAM-PERG and IOTA"
+authors:
+  - family-names: Huynh
+    given-names: Hoang Nhut
+version: "1.0.0"
+date-released: "2026-11-30"
+license: MIT
