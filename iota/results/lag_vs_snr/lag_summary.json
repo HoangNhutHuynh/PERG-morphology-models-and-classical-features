@@ -1,0 +1,66 @@
+{
+  "n_eyes": 574,
+  "dt_ms": 0.5882352941176471,
+  "max_lag_ms": 15.0,
+  "strata_by_snr_phase": {
+    "<1": {
+      "n": 122,
+      "median_abs_lag_ms": 8.23529411764706,
+      "frac_ge_3ms": 0.8114754098360656,
+      "frac_ge_10ms": 0.4180327868852459
+    },
+    "1-2": {
+      "n": 169,
+      "median_abs_lag_ms": 0.5882352941176471,
+      "frac_ge_3ms": 0.2485207100591716,
+      "frac_ge_10ms": 0.023668639053254437
+    },
+    "2-3": {
+      "n": 114,
+      "median_abs_lag_ms": 0.0,
+      "frac_ge_3ms": 0.03508771929824561,
+      "frac_ge_10ms": 0.0
+    },
+    ">=3": {
+      "n": 169,
+      "median_abs_lag_ms": 0.0,
+      "frac_ge_3ms": 0.0,
+      "frac_ge_10ms": 0.0
+    }
+  },
+  "frac_abs_lag_le_1_sample": 0.6045296167247387,
+  "sensitivity_pearson_median_abs_lag_ms_by_stratum": {
+    "<1": 9.117647058823529,
+    "1-2": 1.7647058823529411,
+    "2-3": 0.5882352941176471,
+    ">=3": 0.5882352941176471
+  },
+  "p2p_gain_median": 0.0,
+  "p2p_gain_p90": 0.08685814556691926,
+  "n_eyes_snr_missing": 0,
+  "meta": {
+    "timestamp_utc": "2026-11-24T07:35:15.340186+00:00",
+    "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+    "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+    "git_commit": "d426f324f513630c9cc2ef3784f358f8c5ec6ce1",
+    "seed": null,
+    "packages": {
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.7.2",
+      "torch": "not installed",
+      "sbi": "not installed",
+      "xgboost": "not installed"
+    },
+    "config": {
+      "MAX_LAG_MS": 15.0,
+      "strata": [
+        "<1",
+        "1-2",
+        "2-3",
+        ">=3"
+      ]
+    }
+  }
+}

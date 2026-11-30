@@ -1,0 +1,82 @@
+{
+  "values": {
+    "T1_zero_ref": 0.0,
+    "T2_swap_max_abs": 0.0,
+    "T3a_gain_objective_max_rel": 8.978809323692038e-16,
+    "T3b_gain_minimizer_max_abs": 2.4574515548672626e-06,
+    "T4_inverse_max_abs_uV": 0.005480632707642097,
+    "T5": {
+      "corr": 0.6878818211616342,
+      "rel_err": 0.7202529462461194,
+      "J_hat": 0.0011351821182655408,
+      "J_true": 0.0028271553624409566,
+      "data_hat": 0.00023099883142681439,
+      "data_true": 1.906733788240234e-05,
+      "n_at_bound": 0,
+      "success": true
+    },
+    "T6_info_a2_swap_max_abs": 0.014481672584101227,
+    "T7_info_weak_lambda": {
+      "corr": 0.9024544280478074,
+      "rel_err": 0.4348652575828266,
+      "J_hat": 2.3195904888092524e-05,
+      "J_true": 4.7148218127987884e-05,
+      "data_hat": 2.374051078479163e-06,
+      "data_true": 1.906733788240234e-05,
+      "n_at_bound": 0,
+      "success": true
+    }
+  },
+  "pass": {
+    "T1_zero_ref": true,
+    "T2_swap": true,
+    "T3a_gain_objective": true,
+    "T3b_gain_minimizer": false,
+    "T4_inverse": true,
+    "T5a_optimizer": true,
+    "T5b_recovery_corr": false
+  },
+  "all_pass": false,
+  "v_true": [
+    0.00018452300362238613,
+    0.044811830626270484,
+    -0.041120678304332636,
+    -0.13358877581359113,
+    -0.06820061777575838,
+    -0.14874698324946936,
+    0.009021540389615772,
+    0.20103228683318003,
+    -0.07383097778269944,
+    -0.09307123497299107,
+    0.07347630752777973,
+    0.05353305122400911
+  ],
+  "meta": {
+    "timestamp_utc": "2026-11-23T10:41:16.897175+00:00",
+    "python": "3.12.9 (tags/v3.12.9:fdb8142, Feb  4 2025, 15:27:58) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "git_commit": "bf9590ae61aaedb3c2fa60711e877ae2ce3af378",
+    "seed": 7,
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "torch": "2.5.1+cu121",
+      "sbi": "not installed",
+      "xgboost": "3.4.1"
+    },
+    "config": {
+      "hp": {
+        "M": 6,
+        "lambda_a": 0.01,
+        "lambda_b": 0.01
+      },
+      "hp_weak": {
+        "M": 6,
+        "lambda_a": 0.0001,
+        "lambda_b": 0.0001
+      }
+    }
+  }
+}

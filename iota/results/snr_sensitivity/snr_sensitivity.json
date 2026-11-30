@@ -1,0 +1,76 @@
+{
+  "sigma_scaling": {
+    "0.5": {
+      "frac_records_worse_eye_below_2": 0.12797619047619047,
+      "frac_records_worse_eye_below_1": 0.008928571428571428,
+      "median_eye_snr": 5.79995269824208
+    },
+    "0.75": {
+      "frac_records_worse_eye_below_2": 0.3005952380952381,
+      "frac_records_worse_eye_below_1": 0.044642857142857144,
+      "median_eye_snr": 3.866635132161387
+    },
+    "1.0": {
+      "frac_records_worse_eye_below_2": 0.42857142857142855,
+      "frac_records_worse_eye_below_1": 0.12797619047619047,
+      "median_eye_snr": 2.89997634912104
+    }
+  },
+  "drift_degree": {
+    "0": {
+      "median_eye_snr": 2.2569687780583463,
+      "frac_eyes_below_2": 0.4181547619047619,
+      "frac_records_worse_eye_below_2": 0.6011904761904762,
+      "frac_records_worse_eye_below_1": 0.20833333333333334
+    },
+    "1": {
+      "median_eye_snr": 2.6060645624397036,
+      "frac_eyes_below_2": 0.34970238095238093,
+      "frac_records_worse_eye_below_2": 0.4791666666666667,
+      "frac_records_worse_eye_below_1": 0.17261904761904762
+    },
+    "2": {
+      "median_eye_snr": 2.8999763491210397,
+      "frac_eyes_below_2": 0.3273809523809524,
+      "frac_records_worse_eye_below_2": 0.42857142857142855,
+      "frac_records_worse_eye_below_1": 0.12797619047619047
+    }
+  },
+  "template_attenuation": {
+    "1": {
+      "energy_removed_frac": 0.21120441976150062
+    },
+    "2": {
+      "energy_removed_frac": 0.31990527645185374
+    },
+    "n_normal_eyes": 178
+  },
+  "meta": {
+    "timestamp_utc": "2026-11-24T08:59:54.120898+00:00",
+    "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+    "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+    "git_commit": "d426f324f513630c9cc2ef3784f358f8c5ec6ce1",
+    "seed": null,
+    "packages": {
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.7.2",
+      "torch": "not installed",
+      "sbi": "not installed",
+      "xgboost": "not installed"
+    },
+    "config": {
+      "sigma_scales": [
+        0.5,
+        0.75,
+        1.0
+      ],
+      "drift_degrees": [
+        0,
+        1,
+        2
+      ]
+    }
+  }
+}

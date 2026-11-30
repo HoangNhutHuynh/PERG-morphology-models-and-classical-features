@@ -1,0 +1,114 @@
+{
+  "n_source": 80,
+  "standard_scale_s": 0.6740294763327753,
+  "G1": {
+    "0.1": {
+      "corr": 0.06419269379025293,
+      "median_rel_err": 0.9790048884083407,
+      "detection_auroc": 0.51875
+    },
+    "0.2": {
+      "corr": 0.16908699775537156,
+      "median_rel_err": 0.8682811612525936,
+      "detection_auroc": 0.5078125
+    },
+    "0.3": {
+      "corr": 0.1744887644336887,
+      "median_rel_err": 0.8135448259167424,
+      "detection_auroc": 0.518125
+    },
+    "0.5": {
+      "corr": 0.14025757700545619,
+      "median_rel_err": 0.7644127841924041,
+      "detection_auroc": 0.5334374999999999
+    },
+    "0.8": {
+      "corr": 0.3001663724316325,
+      "median_rel_err": 0.74586416667929,
+      "detection_auroc": 0.6071875
+    }
+  },
+  "G3": {
+    "notch": {
+      "r_hat_auroc": 0.6203125,
+      "median_v_shift": 0.321190005964082
+    },
+    "oscillation": {
+      "r_hat_auroc": 0.56984375,
+      "median_v_shift": 0.4047363912566013
+    },
+    "noise": {
+      "r_hat_auroc": 0.653125,
+      "median_v_shift": 0.3657257997573529
+    }
+  },
+  "H2_pass": false,
+  "C6_pass": false,
+  "meta": {
+    "timestamp_utc": "2026-11-24T05:17:55.934643+00:00",
+    "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "git_commit": "d426f324f513630c9cc2ef3784f358f8c5ec6ce1",
+    "seed": 333,
+    "packages": {
+      "numpy": "2.5.3",
+      "pandas": "3.0.5",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "torch": "2.6.0+cu124",
+      "sbi": "not installed",
+      "xgboost": "not installed"
+    },
+    "config": {
+      "hp": {
+        "M": 4,
+        "lambda_a": 0.01,
+        "lambda_b": 0.001,
+        "mean_err": 1.3152391865352138,
+        "err_identity": 0.8688709486432011,
+        "median_reg_share": 0.07500338226668635,
+        "n_pilot_records": 17,
+        "criterion": "cross-phase LE2 prediction (label-free)",
+        "freeze": "commit + git tag iota-v1.0 after this step",
+        "meta": {
+          "timestamp_utc": "2026-11-23T11:19:17.748141+00:00",
+          "python": "3.12.9 (tags/v3.12.9:fdb8142, Feb  4 2025, 15:27:58) [MSC v.1942 64 bit (AMD64)]",
+          "platform": "Windows-11-10.0.26300-SP0",
+          "git_commit": "058c27647fb1f18e7eb47de553769c599a3958fc",
+          "seed": 111,
+          "packages": {
+            "numpy": "2.4.6",
+            "pandas": "2.3.3",
+            "scipy": "1.18.1",
+            "scikit-learn": "1.9.1",
+            "torch": "2.5.1+cu121",
+            "sbi": "not installed",
+            "xgboost": "3.4.1"
+          },
+          "config": {
+            "grid_M": [
+              4,
+              6,
+              8,
+              10
+            ],
+            "grid_lambda": [
+              1e-06,
+              1e-05,
+              0.0001,
+              0.001,
+              0.01
+            ]
+          }
+        }
+      },
+      "levels": [
+        0.1,
+        0.2,
+        0.3,
+        0.5,
+        0.8
+      ]
+    }
+  }
+}

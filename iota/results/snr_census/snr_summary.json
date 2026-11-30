@@ -1,0 +1,76 @@
+{
+  "n_records": 336,
+  "n_eyes": 672,
+  "sigma_pooled_uV": {
+    "LE": 0.40399871785695873,
+    "RE": 0.42699476021722044
+  },
+  "n_eyes_identical_replicates": 4,
+  "n_records_with_identical_replicates": 2,
+  "snr_mean_quantiles": {
+    "0.05": 0.965,
+    "0.25": 1.685,
+    "0.5": 2.9,
+    "0.75": 4.545,
+    "0.95": 7.758
+  },
+  "snr_phase_quantiles": {
+    "0.05": 0.66,
+    "0.25": 1.188,
+    "0.5": 2.056,
+    "0.75": 3.41,
+    "0.95": 5.891
+  },
+  "fraction_eyes_snr_mean_below": {
+    "1.0": 0.06845238095238096,
+    "2.0": 0.3273809523809524,
+    "3.0": 0.5267857142857143
+  },
+  "fraction_records_worse_eye_below": {
+    "1.0": 0.12797619047619047,
+    "2.0": 0.42857142857142855,
+    "3.0": 0.6398809523809523
+  },
+  "primary_threshold": 2.0,
+  "n_eyes_unreliable_primary": 220,
+  "fraction_eyes_unreliable_among_K1": 0.336734693877551,
+  "n_eff_per_residual_quantiles": {
+    "0.05": 5.5,
+    "0.25": 8.28,
+    "0.5": 13.67,
+    "0.75": 22.28,
+    "0.95": 31.59
+  },
+  "df_eff_sigma2_by_K": {
+    "2": 14.45,
+    "3": 22.58,
+    "4": 21.77,
+    "5": 99.02
+  },
+  "reviewer_df1_claim_note": "compare df_eff_sigma2 at K=2 with 1",
+  "meta": {
+    "timestamp_utc": "2026-11-24T04:33:10.056452+00:00",
+    "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "git_commit": "aa60a6cc92b3fba5e8eb82a31885411bf5276002",
+    "seed": null,
+    "packages": {
+      "numpy": "2.5.3",
+      "pandas": "3.0.5",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "torch": "2.15.0",
+      "sbi": "not installed",
+      "xgboost": "not installed"
+    },
+    "config": {
+      "thresholds": [
+        1.0,
+        2.0,
+        3.0
+      ],
+      "max_lag": 100,
+      "label_free": true
+    }
+  }
+}

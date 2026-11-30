@@ -1,0 +1,99 @@
+{
+  "swap_check": {
+    "full": {
+      "max_abs": 0.0,
+      "median_abs": 0.0
+    },
+    "a2_one_way": {
+      "max_abs": 4.0,
+      "median_abs": 1.0019337405879312
+    }
+  },
+  "variants": {
+    "full": {
+      "n": 336,
+      "success_rate": 0.9494047619047619
+    },
+    "a2_one_way": {
+      "n": 336,
+      "success_rate": 0.9136904761904762
+    },
+    "a3_warp_only": {
+      "n": 336,
+      "success_rate": 0.9285714285714286
+    },
+    "a4_gain_only": {
+      "n": 336,
+      "success_rate": 0.9940476190476191
+    },
+    "a5_mean_phase_only": {
+      "n": 336,
+      "success_rate": 0.9553571428571429
+    },
+    "a6_no_detrend": {
+      "n": 336,
+      "success_rate": 0.9315476190476191
+    }
+  },
+  "C2_pass": true,
+  "meta": {
+    "timestamp_utc": "2026-11-24T04:29:22.684283+00:00",
+    "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "git_commit": "90f92c280d95b71e45c240c1a9e086cf6500c38c",
+    "seed": 222,
+    "packages": {
+      "numpy": "2.5.3",
+      "pandas": "3.0.5",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "torch": "2.15.0",
+      "sbi": "not installed",
+      "xgboost": "not installed"
+    },
+    "config": {
+      "hp": {
+        "M": 4,
+        "lambda_a": 0.01,
+        "lambda_b": 0.001,
+        "mean_err": 1.3152391865352138,
+        "err_identity": 0.8688709486432011,
+        "median_reg_share": 0.07500338226668635,
+        "n_pilot_records": 17,
+        "criterion": "cross-phase LE2 prediction (label-free)",
+        "freeze": "commit + git tag iota-v1.0 after this step",
+        "meta": {
+          "timestamp_utc": "2026-11-23T11:19:17.748141+00:00",
+          "python": "3.12.9 (tags/v3.12.9:fdb8142, Feb  4 2025, 15:27:58) [MSC v.1942 64 bit (AMD64)]",
+          "platform": "Windows-11-10.0.26300-SP0",
+          "git_commit": "058c27647fb1f18e7eb47de553769c599a3958fc",
+          "seed": 111,
+          "packages": {
+            "numpy": "2.4.6",
+            "pandas": "2.3.3",
+            "scipy": "1.18.1",
+            "scikit-learn": "1.9.1",
+            "torch": "2.5.1+cu121",
+            "sbi": "not installed",
+            "xgboost": "3.4.1"
+          },
+          "config": {
+            "grid_M": [
+              4,
+              6,
+              8,
+              10
+            ],
+            "grid_lambda": [
+              1e-06,
+              1e-05,
+              0.0001,
+              0.001,
+              0.01
+            ]
+          }
+        }
+      }
+    }
+  }
+}

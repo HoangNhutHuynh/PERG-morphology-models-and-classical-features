@@ -1,0 +1,337 @@
+id_record,patient,in_pilot_patient,label,is_normal,family,va_re_logMar_f,va_le_logMar_f,va_missing,dva,y_asym,worse_eye,unilateral,K_RE,K_LE,sigma_RE,sigma_LE,sigma_src_RE,sigma_src_LE,excl_RE,excl_LE,eligible_primary,eligible_ovh
+0001,0001,False,normal,True,other,-0.08,0.06,False,-0.14,0.0,LE,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0002,0002,False,congenital stationary night blindness,False,other,0.18,0.16,False,0.01999999999999999,0.0,RE,,2,2,0.3659107676464698,0.46472819296236234,replicate,replicate,0,0,True,True
+0003,0271,True,orbital ischemia,False,other,0.26,0.0,False,0.26,1.0,RE,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,False,False
+0004,0004,True,retinitis pigmentosa,False,other,,,True,,,,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,False,False
+0005,0005,False,normal,True,other,0.1,0.1,False,0.0,0.0,,,3,3,0.5936005872204939,0.3733684417123715,replicate,replicate,0,0,True,True
+0006,0112,False,retinal toxicity,False,other,-0.06,0.04,False,-0.1,0.0,LE,,2,2,0.2827560765909983,0.3240189992485836,replicate,replicate,0,0,True,True
+0007,0007,False,normal,True,other,-0.1,0.07,False,-0.17,0.0,LE,,2,2,0.3128832870929346,0.27793707307027093,replicate,replicate,0,0,True,True
+0008,0008,False,macular dystrophy,False,macular,1.0,0.98,False,0.020000000000000018,0.0,RE,,2,2,0.6083983653118588,0.43389630051129724,replicate,replicate,0,0,True,True
+0009,0009,False,inherited optic atrophy,False,optic,0.32,0.26,False,0.06,0.0,RE,,2,2,0.25312345852438956,0.3394131355748328,replicate,replicate,0,0,True,True
+0010,0010,False,retinitis pigmentosa,False,other,-0.07,0.07,False,-0.14,0.0,LE,,2,2,0.3469688298830011,0.23470898590125985,replicate,replicate,0,0,True,True
+0011,0011,False,retinitis pigmentosa,False,other,0.2,0.1,False,0.1,0.0,RE,,2,2,0.2741570107754913,0.24592883158066192,replicate,replicate,0,0,True,True
+0012,0259,False,chorioretinopathy birdshot type,False,other,0.0,0.0,False,0.0,0.0,,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0013,0013,False,paracentral acute middle maculopathy type 2,False,macular,0.52,-0.04,False,0.56,1.0,RE,,2,2,0.5310215418971054,0.544546291783712,replicate,replicate,0,0,True,True
+0014,0014,False,stargardt disease,False,macular,0.8,0.92,False,-0.12,0.0,LE,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0015,0015,False,neurological disorder right side,False,other,0.7,0.84,False,-0.14,0.0,LE,,2,2,0.5167380851207386,0.45946889286621784,replicate,replicate,0,0,True,True
+0016,0016,False,macular dystrophy,False,macular,0.7,0.8,False,-0.10000000000000009,0.0,LE,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0017,0017,False,x linked retinoschisis,False,other,-0.04,0.0,False,-0.04,0.0,LE,,2,2,0.29499595239160026,0.27464423122565434,replicate,replicate,0,0,True,True
+0018,0018,False,macular dystrophy,False,macular,1.1,1.38,False,-0.2799999999999998,1.0,LE,,2,2,0.33969730202895143,0.5521988872915495,replicate,replicate,0,0,True,True
+0019,0127,False,macular dystrophy,False,macular,0.36,0.1,False,0.26,1.0,RE,,2,2,0.3569905128964277,0.3226867725790592,replicate,replicate,0,0,True,True
+0020,0020,False,stargardt disease,False,macular,0.72,0.78,False,-0.06000000000000005,0.0,LE,,2,2,0.44841036408030754,0.40458924176568284,replicate,replicate,0,0,True,True
+0021,0021,False,congenital achromatopsia,False,other,1.3,1.3,False,0.0,0.0,,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0022,0022,False,bilateral optic nerve atrophy,False,optic,0.22,0.1,False,0.12,0.0,RE,,2,2,0.34210901743287836,0.3368164251276804,replicate,replicate,0,0,True,True
+0023,0023,False,retinitis pigmentosa,False,other,0.5,0.5,False,0.0,0.0,,,2,2,1.3647086045098709,0.5159371069236998,replicate,replicate,0,0,True,True
+0024,0024,False,age related choroidal atrophy,False,other,0.2,0.4,False,-0.2,1.0,LE,,3,3,0.40968616561315646,0.3392053078007735,replicate,replicate,0,0,True,True
+0025,0176,False,macular dystrophy,False,macular,0.08,0.02,False,0.06,0.0,RE,,2,2,0.40316300982082354,0.3158859449746573,replicate,replicate,0,0,True,True
+0026,0026,False,macular dystrophy,False,macular,0.3,0.7,False,-0.39999999999999997,1.0,LE,,2,2,0.31180839608167626,0.5402341081402828,replicate,replicate,0,0,True,True
+0027,0027,False,retinitis pigmentosa (sector),False,other,0.76,0.44,False,0.32,1.0,RE,,3,3,0.4036116998880414,0.5502295684643002,replicate,replicate,0,0,True,True
+0028,0028,False,stargardt disease,False,macular,0.0,0.0,False,0.0,0.0,,,2,2,0.7560389014362617,0.39136049385502464,replicate,replicate,0,0,True,True
+0029,0029,False,normal,True,other,-0.08,-0.08,False,0.0,0.0,,,3,3,0.3271867620900445,0.3565936671068262,replicate,replicate,0,0,True,True
+0030,0030,False,autoimmune retinopathy,False,other,0.14,0.16,False,-0.01999999999999999,0.0,LE,,3,3,0.18844835333504004,0.28296655423009076,replicate,replicate,0,0,True,True
+0031,0031,True,normal,True,other,0.0,-0.02,False,0.02,0.0,RE,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,False,False
+0032,0032,False,macular dystrophy,False,macular,0.12,0.34,False,-0.22000000000000003,1.0,LE,,2,2,0.19550818034115017,0.2327030256110132,replicate,replicate,0,0,True,True
+0033,0324,False,torpedo maculopathy,False,macular,0.08,0.02,False,0.06,0.0,RE,,2,2,0.5792961397691365,0.5241336136805581,replicate,replicate,0,0,True,True
+0034,0034,False,pattern macular dystrophy,False,macular,-0.02,-0.06,False,0.039999999999999994,0.0,RE,,3,3,0.38454085077199607,0.37731985760695663,replicate,replicate,0,0,True,True
+0035,0035,True,normal,True,other,0.0,0.0,False,0.0,0.0,,,2,2,0.8021626616537696,0.47631664224297005,replicate,replicate,0,0,False,False
+0036,0036,False,x linked retinoschisis,False,other,0.52,0.26,False,0.26,1.0,RE,,2,2,0.40914404527685394,0.3269258709662301,replicate,replicate,0,0,True,True
+0037,0037,False,retinitis pigmentosa,False,other,1.52,1.4,False,0.1200000000000001,0.0,RE,,2,2,0.4309308680896989,0.3660361604121505,replicate,replicate,0,0,True,True
+0038,0038,False,retinitis pigmentosa,False,other,0.52,0.4,False,0.12,0.0,RE,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0039,0039,True,normal,True,other,0.0,0.0,False,0.0,0.0,,,2,2,0.5462833039147527,0.7797256296052276,replicate,replicate,0,0,False,False
+0040,0040,False,chorioretinopathy birdshot type,False,other,0.0,0.04,False,-0.04,0.0,LE,,3,3,0.4528373958886375,0.305520053257605,replicate,replicate,0,0,True,True
+0041,0041,False,traumatic optic neuropathy,False,optic,-0.08,0.02,False,-0.1,0.0,LE,LE,3,3,0.9644724103370115,1.132418872143855,replicate,replicate,0,0,True,True
+0042,0042,False,normal,True,other,,,True,,,,,2,2,0.679587344725218,0.5603821923986639,replicate,replicate,0,0,False,True
+0043,0043,False,rubella retinopathy,False,other,,,True,,,,,2,2,0.3850091382803785,0.3315120376498654,replicate,replicate,0,0,False,True
+0044,0044,False,macular dystrophy,False,macular,0.4,0.52,False,-0.12,0.0,LE,,2,2,0.4920275112129782,0.408611164220597,replicate,replicate,0,0,True,True
+0045,0045,False,macular dystrophy,False,macular,0.84,0.82,False,0.020000000000000018,0.0,RE,,2,2,0.2938709369423743,0.5993647077279783,replicate,replicate,0,0,True,True
+0046,0046,False,retinal toxicity,False,other,0.84,1.06,False,-0.22000000000000008,1.0,LE,,2,2,0.6435154618901568,0.4565774808932041,replicate,replicate,0,0,True,True
+0047,0047,False,normal,True,other,0.0,0.0,False,0.0,0.0,,,2,2,0.5601805505022867,0.34819371542114524,replicate,replicate,0,0,True,True
+0048,0048,False,normal,True,other,-0.04,-0.02,False,-0.02,0.0,LE,,2,2,0.8106680732971462,0.30880327587359796,replicate,replicate,0,0,True,True
+0049,0271,True,orbital ischemia,False,other,0.12,-0.08,False,0.2,1.0,RE,,2,2,0.37699498084699135,0.19386543517357466,replicate,replicate,0,0,False,False
+0050,0109,False,retinitis pigmentosa,False,other,,,True,,,,,2,2,0.6701036868182038,0.4072520257054044,replicate,replicate,0,0,False,True
+0051,0051,False,normal,True,other,0.66,0.64,False,0.020000000000000018,0.0,RE,,2,2,0.35388722665999095,0.5127587124055356,replicate,replicate,0,0,True,True
+0052,0052,False,macular dystrophy,False,macular,0.4,0.12,False,0.28,1.0,RE,,2,2,0.16613249928433968,0.33382963803828697,replicate,replicate,0,0,True,True
+0053,0053,False,nonarteritic anterior ischemic optic neuropathy,False,optic,-0.04,0.8,False,-0.8400000000000001,1.0,LE,LE,2,2,1.201694557547002,0.5079638382695328,replicate,replicate,0,0,True,True
+0054,0054,False,retinitis pigmentosa,False,other,0.66,0.46,False,0.2,1.0,RE,,2,2,0.4446352041871819,0.26685143769903613,replicate,replicate,0,0,True,True
+0055,0055,True,retrobulbar neuritis,False,optic,0.8,0.0,False,0.8,1.0,RE,RE,2,2,0.5612029302648862,0.3291715778433939,replicate,replicate,0,0,False,False
+0056,0056,False,normal,True,other,0.22,0.16,False,0.06,0.0,RE,,2,2,0.471399318643149,0.39616046381512343,replicate,replicate,0,0,True,True
+0057,0057,False,congenital stationary night blindness,False,other,1.0,0.8,False,0.19999999999999996,0.0,RE,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0058,0058,False,normal,True,other,-0.06,-0.04,False,-0.019999999999999997,0.0,LE,,2,2,0.44695638147295447,0.4301406042904496,replicate,replicate,0,0,True,True
+0059,0059,False,cone-rod dystrophy,False,other,0.4,0.5,False,-0.09999999999999998,0.0,LE,,2,2,0.299468330926465,0.3586289267599761,replicate,replicate,0,0,True,True
+0060,0060,False,congenital achromatopsia,False,other,0.0,0.0,False,0.0,0.0,,,3,3,1.1871621776728458,0.8129731216753261,replicate,replicate,0,0,True,True
+0061,0061,False,retinitis pigmentosa,False,other,0.5,0.5,False,0.0,0.0,,,2,2,3.7824159979920653,1.802348157395935,replicate,replicate,0,0,True,True
+0062,0090,False,normal,True,other,0.16,0.1,False,0.06,0.0,RE,,2,2,0.41447985682652966,0.3164529553387738,replicate,replicate,0,0,True,True
+0063,0063,False,retinitis pigmentosa,False,other,0.3,0.24,False,0.06,0.0,RE,,3,3,0.41772296646010526,0.25646132917654735,replicate,replicate,0,0,True,True
+0064,0064,False,normal,True,other,0.22,0.3,False,-0.07999999999999999,0.0,LE,,2,2,0.5662604665728075,0.25573382433416314,replicate,replicate,0,0,True,True
+0065,0065,False,normal,True,other,,,True,,,,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,False,True
+0066,0066,False,congenital achromatopsia,False,other,0.08,-0.06,False,0.14,0.0,RE,,2,2,0.4000260897403499,0.5156184011616788,replicate,replicate,0,0,True,True
+0067,0067,False,retinitis pigmentosa,False,other,0.16,0.16,False,0.0,0.0,,,2,2,0.40448064441825726,0.1877899168491062,replicate,replicate,0,0,True,True
+0068,0161,False,optic neuropathy,False,optic,0.4,0.3,False,0.10000000000000003,0.0,RE,,2,2,0.29197975135536264,0.3147086202167178,replicate,replicate,0,0,True,True
+0069,0069,False,foveal hypoplasia,False,macular,0.4,1.0,False,-0.6,1.0,LE,,2,2,0.5405887382031869,0.5437297364423374,replicate,replicate,0,0,True,True
+0070,0070,False,macular dystrophy,False,macular,0.36,0.22,False,0.13999999999999999,0.0,RE,,2,2,0.4655565508638885,0.3549758650109405,replicate,replicate,0,0,True,True
+0071,0157,True,normal,True,other,0.12,0.1,False,0.01999999999999999,0.0,RE,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,False,False
+0072,0072,False,cone-rod dystrophy,False,other,0.22,0.3,False,-0.07999999999999999,0.0,LE,,2,2,0.6341799656779679,1.1489321565329473,replicate,replicate,0,0,True,True
+0073,0073,False,normal,True,other,-0.1,-0.1,False,0.0,0.0,,,2,2,0.4882464622147178,0.21483536067147604,replicate,replicate,0,0,True,True
+0074,0074,False,normal,True,other,0.1,0.0,False,0.1,0.0,RE,,2,2,0.5625358578174866,0.529413995997697,replicate,replicate,0,0,True,True
+0075,0075,False,normal,True,other,0.42,0.66,False,-0.24000000000000005,1.0,LE,,3,3,0.40899175867178295,0.3579357173082745,replicate,replicate,0,0,True,True
+0076,0076,False,normal,True,other,0.56,0.54,False,0.020000000000000018,0.0,RE,,2,2,0.21619639718257513,0.2539739100567186,replicate,replicate,0,0,True,True
+0077,0077,False,congenital stationary night blindness,False,other,0.22,0.0,False,0.22,1.0,RE,,2,2,0.47844421096628215,0.3108406912296882,replicate,replicate,0,0,True,True
+0078,0078,False,normal,True,other,0.25,0.25,False,0.0,0.0,,,2,2,3.5571220544483357,4.323327215946278,replicate,replicate,0,0,True,True
+0079,0079,False,cone-rod dystrophy,False,other,0.7,1.24,False,-0.54,1.0,LE,,2,2,0.49265674464629705,0.491507742712324,replicate,replicate,0,0,True,True
+0080,0080,False,normal,True,other,-0.1,-0.1,False,0.0,0.0,,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0081,0081,False,retinitis pigmentosa,False,other,0.4,0.4,False,0.0,0.0,,,2,2,0.3650429325331394,0.7202564260558854,replicate,replicate,0,0,True,True
+0082,0082,False,stargardt disease,False,macular,0.06,0.36,False,-0.3,1.0,LE,,4,4,0.5212606161083477,0.47501870081640174,replicate,replicate,0,0,True,True
+0083,0264,False,retinitis pigmentosa,False,other,-0.08,0.0,False,-0.08,0.0,LE,,2,2,0.3438130776831604,0.5404804275031926,replicate,replicate,0,0,True,True
+0084,0084,False,inherited optic atrophy,False,optic,3.0,3.0,False,0.0,0.0,,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0085,0096,True,normal,True,other,0.0,0.0,False,0.0,0.0,,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,False,False
+0086,0188,False,retinitis pigmentosa,False,other,-0.06,0.06,False,-0.12,0.0,LE,,2,2,0.3557469590239477,0.45858631270944117,replicate,replicate,0,0,True,True
+0087,0087,False,normal,True,other,0.18,0.18,False,0.0,0.0,,,3,3,0.3645548376927711,0.49013576931430614,replicate,replicate,0,0,True,True
+0088,0088,False,toxic neuropathy,False,optic,0.0,-0.02,False,0.02,0.0,RE,RE,2,2,0.3733386642098229,0.3012656474428491,replicate,replicate,0,0,True,True
+0089,0089,False,retinitis pigmentosa,False,other,0.06,0.04,False,0.019999999999999997,0.0,RE,,2,2,0.25810540669894333,0.27977588220667415,replicate,replicate,0,0,True,True
+0090,0090,False,normal,True,other,1.3,0.38,False,0.92,1.0,RE,,2,2,0.4592236575726032,0.2221759229392895,replicate,replicate,0,0,True,True
+0091,0091,False,normal,True,other,-0.02,-0.02,False,0.0,0.0,,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0092,0092,False,normal,True,other,0.24,0.34,False,-0.10000000000000003,0.0,LE,,2,2,0.5812236845451811,0.7960815586411746,replicate,replicate,0,0,True,True
+0093,0093,False,stargardt disease,False,macular,0.0,0.0,False,0.0,0.0,,,2,2,0.37933840688209314,0.4507062075170203,replicate,replicate,0,0,True,True
+0094,0094,False,pattern macular dystrophy,False,macular,0.12,0.02,False,0.09999999999999999,0.0,RE,,2,2,0.2874023504910992,0.24367062195976144,replicate,replicate,0,0,True,True
+0095,0270,False,cone-rod dystrophy,False,other,0.34,0.26,False,0.08000000000000002,0.0,RE,,2,2,0.43784464407547286,0.3239591904370823,replicate,replicate,0,0,True,True
+0096,0096,True,normal,True,other,,,True,,,,,2,2,0.71213453262781,0.6544843327435136,replicate,replicate,0,0,False,False
+0097,0097,False,normal,True,other,1.0,0.8,False,0.19999999999999996,0.0,RE,,2,2,0.2700484333999687,0.31176414396534996,replicate,replicate,0,0,True,True
+0098,0098,False,normal,True,other,-0.04,1.3,False,-1.34,1.0,LE,,2,2,0.5524306152921248,0.6610594189905266,replicate,replicate,0,0,True,True
+0099,0099,False,retinal toxicity,False,other,-0.08,-0.08,False,0.0,0.0,,,2,2,0.39690715539099264,0.41565394086102886,replicate,replicate,0,0,True,True
+0100,0100,False,inherited optic atrophy,False,optic,0.5,0.5,False,0.0,0.0,,,2,2,0.3928968871780056,0.8766144880094381,replicate,replicate,0,0,True,True
+0101,0101,False,macular dystrophy,False,macular,1.08,0.34,False,0.74,1.0,RE,,2,2,0.5129168420089827,0.3269443864682788,replicate,replicate,0,0,True,True
+0102,0102,False,blue cone monochromatism,False,other,1.0,0.98,False,0.020000000000000018,0.0,RE,,2,2,0.4245438995927066,0.41802365776413,replicate,replicate,0,0,True,True
+0103,0103,False,chorioretinopathy birdshot type,False,other,0.8,0.12,False,0.68,1.0,RE,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0104,0104,False,ischemic optic neuropathy,False,optic,-0.08,0.26,False,-0.34,1.0,LE,LE,2,2,0.486156168302786,0.6689942998865106,replicate,replicate,0,0,True,True
+0105,0105,False,pattern macular dystrophy,False,macular,-0.02,-0.02,False,0.0,0.0,,,2,2,0.4049894456698384,0.34503705344273117,replicate,replicate,0,0,True,True
+0106,0106,False,macular dystrophy,False,macular,0.8,0.34,False,0.46,1.0,RE,,2,2,0.27427424161034775,0.2904574246331635,replicate,replicate,0,0,True,True
+0107,0107,False,albinoidism,False,other,0.06,0.16,False,-0.1,0.0,LE,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0108,0108,False,normal,True,other,1.3,0.92,False,0.38,1.0,RE,,2,2,0.4263898867324694,0.3877369213391502,replicate,replicate,0,0,True,True
+0109,0109,False,retinitis pigmentosa,False,other,0.0,0.0,False,0.0,0.0,,,2,2,0.5373852304861043,0.24819597483571654,replicate,replicate,0,0,True,True
+0110,0110,False,retinitis pigmentosa,False,other,0.74,0.12,False,0.62,1.0,RE,,2,2,0.5432476871230967,1.0303826087474202,replicate,replicate,0,0,True,True
+0111,0111,False,normal,True,other,,,True,,,,,2,2,0.34146639119734856,0.5905206452461907,replicate,replicate,0,0,False,True
+0112,0112,False,retinal toxicity,False,other,-0.08,-0.04,False,-0.04,0.0,LE,,2,2,0.48535439419802756,0.24105707231596776,replicate,replicate,0,0,True,True
+0113,0113,False,congenital stationary night blindness,False,other,0.5,0.5,False,0.0,0.0,,,2,2,0.2710600113813219,0.48516287398326957,replicate,replicate,0,0,True,True
+0114,0114,False,x linked retinoschisis,False,other,0.2,0.2,False,0.0,0.0,,,3,3,0.41815940963634535,0.3958696268557826,replicate,replicate,0,0,True,True
+0115,0115,False,normal,True,other,0.16,0.16,False,0.0,0.0,,,2,2,0.5462567596273253,0.6645712398539253,replicate,replicate,0,0,True,True
+0116,0116,False,normal,True,other,-0.08,-0.1,False,0.020000000000000004,0.0,RE,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0117,0117,False,retinitis pigmentosa,False,other,0.78,0.4,False,0.38,1.0,RE,,2,2,0.3790405828285659,0.39690410790691777,replicate,replicate,0,0,True,True
+0118,0118,False,normal,True,other,0.0,0.0,False,0.0,0.0,,,2,2,0.47748524229531786,0.6085551693195516,replicate,replicate,0,0,True,True
+0119,0119,False,congenital stationary night blindness,False,other,0.22,0.16,False,0.06,0.0,RE,,2,2,0.29062314427073527,0.3599273000895104,replicate,replicate,0,0,True,True
+0120,0120,False,retinitis pigmentosa,False,other,0.4,0.46,False,-0.06,0.0,LE,,2,2,0.5190043130227011,0.4553190549620922,replicate,replicate,0,0,True,True
+0121,0121,False,x linked retinoschisis,False,other,0.8,2.0,False,-1.2,1.0,LE,,2,2,0.4799799079474621,0.7703884450610494,replicate,replicate,0,0,True,True
+0122,0122,False,normal,True,other,0.06,0.02,False,0.039999999999999994,0.0,RE,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0123,0123,False,vitamin a deficit,False,other,1.6,1.6,False,0.0,0.0,,,2,2,0.6228145031377037,0.5758409727070657,replicate,replicate,0,0,True,True
+0124,0124,False,normal,True,other,0.02,-0.08,False,0.1,0.0,RE,,3,3,0.546211733887821,0.4759319848573906,replicate,replicate,0,0,True,True
+0125,0125,False,pseudopapiledema,False,other,1.25,1.25,False,0.0,0.0,,,3,3,0.34495895078302224,0.265552107680668,replicate,replicate,0,0,True,True
+0126,0332,False,autoimmune retinopathy,False,other,-0.02,-0.04,False,0.02,0.0,RE,,2,2,0.33912060150334006,0.31416256777753343,replicate,replicate,0,0,True,True
+0127,0127,False,macular dystrophy,False,macular,0.0,0.12,False,-0.12,0.0,LE,,2,2,0.42606897958312157,0.4474338197870559,replicate,replicate,0,0,True,True
+0128,0128,False,congenital achromatopsia,False,other,1.3,1.3,False,0.0,0.0,,,2,2,3.495162110543854,3.382822489541254,replicate,replicate,0,0,True,True
+0129,0129,False,normal,True,other,0.18,1.44,False,-1.26,1.0,LE,,2,2,0.8527238922060864,0.4252272070540835,replicate,replicate,0,0,True,True
+0130,0130,False,normal,True,other,0.6,0.6,False,0.0,0.0,,,2,2,0.2920271965659464,0.2518828206599479,replicate,replicate,0,0,True,True
+0131,0319,False,autoimmune retinopathy,False,other,0.04,0.05,False,-0.010000000000000002,0.0,LE,,2,2,0.3426765459984792,0.41414874842473237,replicate,replicate,0,0,True,True
+0132,0132,False,macular dystrophy,False,macular,0.96,0.4,False,0.5599999999999999,1.0,RE,,2,2,0.31359718800440556,0.2698827796510409,replicate,replicate,0,0,True,True
+0133,0133,False,bilateral optic nerve atrophy,False,optic,0.54,0.32,False,0.22000000000000003,1.0,RE,,3,3,0.3628020446545448,0.3904235561148537,replicate,replicate,0,0,True,True
+0134,0134,False,normal,True,other,0.22,0.3,False,-0.07999999999999999,0.0,LE,,2,2,0.5422279751196811,0.4407537943384769,replicate,replicate,0,0,True,True
+0135,0135,False,macular dystrophy,False,macular,0.8,0.3,False,0.5,1.0,RE,,3,3,0.28578025498187143,0.2704354508880139,replicate,replicate,0,0,True,True
+0136,0136,False,central nervous system infection,False,other,,,True,,,,,2,2,0.4907580946589373,0.45097154127772504,replicate,replicate,0,0,False,True
+0137,0137,False,normal,True,other,-0.08,-0.08,False,0.0,0.0,,,3,3,0.8129367023832537,0.3505766297624074,replicate,replicate,0,0,True,True
+0138,0138,False,red and blue cone monochromacy,False,other,0.0,0.0,False,0.0,0.0,,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0139,0139,False,stargardt disease,False,macular,-0.1,0.0,False,-0.1,0.0,LE,,2,2,0.3564768064537232,0.43575588855459557,replicate,replicate,0,0,True,True
+0140,0140,False,central serous chorioretinopathy (cscr),False,macular,0.0,0.1,False,-0.1,0.0,LE,,2,2,0.3583122252851582,0.3841582105047118,replicate,replicate,0,0,True,True
+0141,0141,False,normal,True,other,0.0,0.07,False,-0.07,0.0,LE,,2,2,0.2920386716784921,0.5452170641854749,replicate,replicate,0,0,True,True
+0142,0142,False,normal,True,other,,,True,,,,,2,2,0.6432165554078261,0.34135898367517925,replicate,replicate,0,0,False,True
+0143,0143,False,macular dystrophy,False,macular,0.4,0.5,False,-0.09999999999999998,0.0,LE,,2,2,0.5472570808200269,0.6489331305192845,replicate,replicate,0,0,True,True
+0144,0144,False,normal,True,other,-0.08,-0.08,False,0.0,0.0,,,2,2,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0145,0145,False,retinitis pigmentosa,False,other,0.28,0.54,False,-0.26,1.0,LE,,2,2,0.25154463027234236,0.31138249277041635,replicate,replicate,0,0,True,True
+0146,0146,False,retinitis pigmentosa,False,other,0.18,0.18,False,0.0,0.0,,,2,2,0.6280242726585974,0.506998805586783,replicate,replicate,0,0,True,True
+0147,0259,False,chorioretinopathy birdshot type,False,other,-0.04,-0.04,False,0.0,0.0,,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0148,0148,False,stargardt disease,False,macular,3.0,2.0,False,1.0,1.0,RE,,2,2,0.9570632289896397,0.5658908105587671,replicate,replicate,0,0,True,True
+0149,0149,False,retinal toxicity,False,other,0.1,0.1,False,0.0,0.0,,,2,2,0.42699476021722044,0.4802489481052396,replicate,replicate,0,0,True,True
+0150,0259,False,chorioretinopathy birdshot type,False,other,-0.04,0.18,False,-0.22,1.0,LE,,2,2,0.26678939136862023,0.20160885947505536,replicate,replicate,0,0,True,True
+0151,0151,False,retinitis pigmentosa,False,other,0.26,0.32,False,-0.06,0.0,LE,,2,2,0.6369076957708161,0.4834554016199523,replicate,replicate,0,0,True,True
+0152,0152,False,retinitis pigmentosa,False,other,0.1,0.0,False,0.1,0.0,RE,,2,2,0.3656783228911356,0.35765993444117267,replicate,replicate,0,0,True,True
+0153,0153,False,infectious neuritis,False,optic,0.2,0.6,False,-0.39999999999999997,1.0,LE,LE,2,2,0.532424048875263,0.3574256736857599,replicate,replicate,0,0,True,True
+0154,0271,True,orbital ischemia,False,other,0.12,-0.04,False,0.16,0.0,RE,,2,2,0.26753545245486815,0.3912180473064905,replicate,replicate,0,0,False,False
+0155,0164,True,retinitis pigmentosa,False,other,-0.06,-0.04,False,-0.019999999999999997,0.0,LE,,4,4,0.470250866104225,0.474821146438728,replicate,replicate,0,0,False,False
+0156,0173,False,stargardt disease,False,macular,-0.02,-0.04,False,0.02,0.0,RE,,2,2,0.2398297506782678,0.23089135860690074,replicate,replicate,0,0,True,True
+0157,0157,True,normal,True,other,0.06,0.02,False,0.039999999999999994,0.0,RE,,2,2,0.5173926069856266,0.3782215430118123,replicate,replicate,0,0,False,False
+0158,0158,False,normal,True,other,0.4,0.52,False,-0.12,0.0,LE,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0159,0290,False,chorioretinopathy birdshot type,False,other,0.16,0.16,False,0.0,0.0,,,2,2,0.5017766873509788,0.5803282884280909,replicate,replicate,0,0,True,True
+0160,0160,False,stargardt disease,False,macular,0.78,0.8,False,-0.020000000000000018,0.0,LE,,3,3,0.6984099376935405,0.4716756519691192,replicate,replicate,0,0,True,True
+0161,0161,False,optic neuropathy,False,optic,,,True,,,,,2,2,0.6366576185752912,0.37269652611280757,replicate,replicate,0,0,False,True
+0162,0162,False,normal,True,other,0.52,2.0,False,-1.48,1.0,LE,,3,3,0.4721155174667207,0.8326326255101119,replicate,replicate,0,0,True,True
+0163,0163,False,congenital achromatopsia,False,other,0.8,0.8,False,0.0,0.0,,,2,2,0.6375999973720411,0.556220186733632,replicate,replicate,0,0,True,True
+0164,0164,True,retinitis pigmentosa,False,other,-0.04,0.0,False,-0.04,0.0,LE,,2,2,0.3493761571501294,0.37287761456515256,replicate,replicate,0,0,False,False
+0165,0165,False,normal,True,other,-0.1,0.0,False,-0.1,0.0,LE,,2,2,0.24685020620298073,0.3481594257591877,replicate,replicate,0,0,True,True
+0166,0166,False,stargardt disease,False,macular,0.28,-0.02,False,0.30000000000000004,1.0,RE,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0167,0167,False,pseudovitelliform macular dystrophy,False,macular,0.4,0.04,False,0.36000000000000004,1.0,RE,,2,2,0.9241026865477776,0.9264485707697232,replicate,replicate,0,0,True,True
+0168,0168,False,macular dystrophy,False,macular,0.18,0.18,False,0.0,0.0,,,2,2,0.42464903384032254,0.37258499185251537,replicate,replicate,0,0,True,True
+0169,0169,False,optic neuropathy,False,optic,0.0,1.3,False,-1.3,1.0,LE,,3,3,0.38590345198112186,0.3334058134113906,replicate,replicate,0,0,True,True
+0170,0170,False,normal,True,other,-0.02,-0.02,False,0.0,0.0,,,2,2,0.3085130023621903,0.31064229663875387,replicate,replicate,0,0,True,True
+0171,0171,False,retinitis pigmentosa,False,other,0.8,0.4,False,0.4,1.0,RE,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0172,0172,False,normal,True,other,,,True,,,,,2,2,0.6348501744862531,0.36230895554346715,replicate,replicate,0,0,False,True
+0173,0173,False,stargardt disease,False,macular,0.0,0.0,False,0.0,0.0,,,2,2,0.551645650716451,0.3063617999290623,replicate,replicate,0,0,True,True
+0174,0174,False,macular dystrophy,False,macular,0.24,0.04,False,0.19999999999999998,0.0,RE,,2,2,0.36804684960334155,0.3049158298221708,replicate,replicate,0,0,True,True
+0175,0175,False,normal,True,other,0.0,0.0,False,0.0,0.0,,,2,2,0.6905184132500014,0.5425068154500396,replicate,replicate,0,0,True,True
+0176,0176,False,macular dystrophy,False,macular,0.4,0.08,False,0.32,1.0,RE,,3,3,0.3963106201681737,0.4921880492670727,replicate,replicate,0,0,True,True
+0177,0177,False,macular dystrophy,False,macular,0.28,1.08,False,-0.8,1.0,LE,,2,2,0.4049340017344696,0.5170779627974834,replicate,replicate,0,0,True,True
+0178,0178,False,macular dystrophy,False,macular,0.04,0.04,False,0.0,0.0,,,2,2,0.34175215936713865,0.1815617039150285,replicate,replicate,0,0,True,True
+0179,0179,False,normal,True,other,-0.04,-0.08,False,0.04,0.0,RE,,2,2,0.41352372343205906,0.5031368445311248,replicate,replicate,0,0,True,True
+0180,0180,True,normal,True,other,0.52,0.28,False,0.24,1.0,RE,,2,2,0.2310697442028781,0.22522074500905867,replicate,replicate,0,0,False,False
+0181,0181,False,retinitis pigmentosa,False,other,0.04,-0.04,False,0.08,0.0,RE,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0182,0182,False,inherited optic atrophy,False,optic,0.14,0.0,False,0.14,0.0,RE,,2,2,0.288957330362425,0.49780615195435685,replicate,replicate,0,0,True,True
+0183,0183,False,stargardt disease,False,macular,0.36,0.8,False,-0.44000000000000006,1.0,LE,,3,3,0.43242678891730013,0.37089692722433865,replicate,replicate,0,0,True,True
+0184,0184,False,normal,True,other,3.0,2.0,False,1.0,1.0,RE,,3,3,0.4968130259321379,0.5554473897305394,replicate,replicate,0,0,True,True
+0185,0185,False,nonarteritic anterior ischemic optic neuropathy,False,optic,1.5,0.1,False,1.4,1.0,RE,RE,2,2,0.6233999697408908,0.37284991414964935,replicate,replicate,0,0,True,True
+0186,0186,False,stargardt disease,False,macular,1.02,1.0,False,0.020000000000000018,0.0,RE,,2,2,0.3995728495699718,0.45776278459667774,replicate,replicate,0,0,True,True
+0187,0187,False,normal,True,other,0.0,0.0,False,0.0,0.0,,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0188,0188,False,retinitis pigmentosa (sector),False,other,0.0,0.0,False,0.0,0.0,,,4,4,0.8433261515906311,0.31745489860256276,replicate,replicate,0,0,True,True
+0189,0189,False,central serous chorioretinopathy (cscr),False,macular,0.68,1.3,False,-0.62,1.0,LE,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0190,0190,False,macular dystrophy,False,macular,0.4,0.5,False,-0.09999999999999998,0.0,LE,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0191,0191,False,cone-rod dystrophy,False,other,0.0,0.0,False,0.0,0.0,,,2,2,0.319692731627622,0.5107394635612271,replicate,replicate,0,0,True,True
+0192,0192,False,central serous chorioretinopathy (cscr),False,macular,0.4,0.5,False,-0.09999999999999998,0.0,LE,,2,2,0.3433906088653609,0.37621923082289505,replicate,replicate,0,0,True,True
+0193,0193,False,retinitis pigmentosa,False,other,,,True,,,,,4,4,1.7703366993047616,1.6564512482803548,replicate,replicate,0,0,False,True
+0194,0194,True,normal,True,other,2.29999999999999,0.04,False,2.25999999999999,1.0,RE,,2,2,0.36466678752189774,0.21587310594279704,replicate,replicate,0,0,False,False
+0195,0195,False,macular dystrophy,False,macular,0.1,0.6,False,-0.5,1.0,LE,,2,2,0.3233645616834064,0.3210839502582063,replicate,replicate,0,0,True,True
+0196,0336,False,normal,True,other,-0.02,-0.02,False,0.0,0.0,,,2,2,1.2431583048753476,0.47304252797659246,replicate,replicate,0,0,True,True
+0197,0197,False,normal,True,other,1.52,1.52,False,0.0,0.0,,,2,2,0.5051992048633558,0.6018301475950304,replicate,replicate,0,0,True,True
+0198,0198,False,normal,True,other,0.16,0.1,False,0.06,0.0,RE,,2,2,0.8117713294737774,1.4592729545119547,replicate,replicate,0,0,True,True
+0199,0199,False,normal,True,other,0.22,0.16,False,0.06,0.0,RE,,2,2,1.11193647267394,1.1764042758023578,replicate,replicate,0,0,True,True
+0200,0200,False,normal,True,other,0.0,0.14,False,-0.14,0.0,LE,,2,2,0.7830862680433837,0.548878515653918,replicate,replicate,0,0,True,True
+0201,0201,False,systemic disorder with ocular manifestations,False,other,0.16,0.3,False,-0.13999999999999999,0.0,LE,,2,2,0.5582726677268995,0.46815555785229834,replicate,replicate,0,0,True,True
+0202,0202,False,normal,True,other,0.0,0.04,False,-0.04,0.0,LE,,2,2,0.35198810961939814,0.3198788058988131,replicate,replicate,0,0,True,True
+0203,0292,True,retinal toxicity,False,other,0.0,0.0,False,0.0,0.0,,,2,2,0.3026243269469626,0.2166559295348078,replicate,replicate,0,0,False,False
+0204,0204,False,traumatic optic neuropathy,False,optic,3.0,-0.08,False,3.08,1.0,RE,,2,2,0.2940559659533996,0.3752001983410935,replicate,replicate,0,0,True,True
+0205,0205,False,retinitis pigmentosa (sector),False,other,0.16,0.1,False,0.06,0.0,RE,,2,2,0.2240905615605067,0.19692063507788798,replicate,replicate,0,0,True,True
+0206,0206,False,macular telangiectasias,False,macular,-0.04,-0.08,False,0.04,0.0,RE,,2,2,0.39254820432352655,0.2888077724438171,replicate,replicate,0,0,True,True
+0207,0207,False,sarcoidosis neuropathy,False,optic,3.0,3.0,False,0.0,0.0,,,2,2,0.8546725823117374,0.5724915827193053,replicate,replicate,0,0,True,True
+0208,0208,False,normal,True,other,0.1,0.16,False,-0.06,0.0,LE,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0209,0209,True,retinitis pigmentosa,False,other,-0.08,-0.08,False,0.0,0.0,,,2,2,0.4141803714655615,0.3209715351449479,replicate,replicate,0,0,False,False
+0210,0210,False,normal,True,other,0.16,0.1,False,0.06,0.0,RE,,2,2,0.3444808037413977,0.4235228873797374,replicate,replicate,0,0,True,True
+0211,0268,False,normal,True,other,0.36,0.3,False,0.06,0.0,RE,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0212,0212,False,normal,True,other,-0.08,-0.08,False,0.0,0.0,,,2,2,0.3734048370025007,0.37841127995978263,replicate,replicate,0,0,True,True
+0213,0213,False,retinitis pigmentosa,False,other,3.0,0.16,False,2.84,1.0,RE,,2,2,0.18757091537259593,0.24651761482275955,replicate,replicate,0,0,True,True
+0214,0214,False,macular dystrophy,False,macular,0.04,0.2,False,-0.16,0.0,LE,,2,2,0.3180855175259482,0.22326526105267863,replicate,replicate,0,0,True,True
+0215,0215,False,normal,True,other,0.0,-0.04,False,0.04,0.0,RE,,2,2,0.33534076599005525,0.3937678944749989,replicate,replicate,0,0,True,True
+0216,0216,False,retinitis pigmentosa,False,other,0.2,0.2,False,0.0,0.0,,,2,2,0.43365882145797396,0.3969470604201488,replicate,replicate,0,0,True,True
+0217,0217,False,normal,True,other,0.16,0.16,False,0.0,0.0,,,2,2,0.49419636251444155,0.60442678480712,replicate,replicate,0,0,True,True
+0218,0218,False,normal,True,other,-0.08,-0.04,False,-0.04,0.0,LE,,2,2,0.38620461274412954,0.503965503588996,replicate,replicate,0,0,True,True
+0219,0219,False,systemic disorder with ocular manifestations,False,other,-0.04,-0.04,False,0.0,0.0,,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0220,0220,False,retinitis pigmentosa,False,other,0.26,0.26,False,0.0,0.0,,,2,2,0.19789747130415175,0.5491851641536698,replicate,replicate,0,0,True,True
+0221,0332,False,autoimmune retinopathy,False,other,-0.04,-0.08,False,0.04,0.0,RE,,2,2,0.26207424840062027,0.24421023459250799,replicate,replicate,0,0,True,True
+0222,0222,False,retinitis pigmentosa,False,other,0.22,0.4,False,-0.18000000000000002,0.0,LE,,2,2,0.33552590248351544,0.5143990208322597,replicate,replicate,0,0,True,True
+0223,0223,False,normal,True,other,0.04,0.04,False,0.0,0.0,,,2,2,0.6752000055962195,0.36966003202619696,replicate,replicate,0,0,True,True
+0224,0224,False,congenital stationary night blindness,False,other,0.28,0.28,False,0.0,0.0,,,2,2,0.516040175532201,0.2951435487923516,replicate,replicate,0,0,True,True
+0225,0225,False,normal,True,other,0.0,0.36,False,-0.36,1.0,LE,,3,3,0.47856848650645434,0.43847726545228516,replicate,replicate,0,0,True,True
+0226,0226,False,normal,True,other,-0.08,-0.08,False,0.0,0.0,,,2,2,0.2704929177038035,0.246352457496444,replicate,replicate,0,0,True,True
+0227,0227,False,cone-rod dystrophy,False,other,0.44,0.48,False,-0.03999999999999998,0.0,LE,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0228,0228,False,cone-rod dystrophy,False,other,,,True,,,,,2,2,0.2819502209435746,0.49396799930227264,replicate,replicate,0,0,False,True
+0229,0229,False,pathologic myopia,False,other,0.16,0.16,False,0.0,0.0,,,2,2,0.4940901607620545,0.6922687722550201,replicate,replicate,0,0,True,True
+0230,0230,False,retinitis pigmentosa,False,other,,,True,,,,,2,2,0.5779331195305645,0.4179526618177856,replicate,replicate,0,0,False,True
+0231,0259,False,chorioretinopathy birdshot type,False,other,0.0,0.02,False,-0.02,0.0,LE,,2,2,0.3728118453356415,0.28020245433110497,replicate,replicate,0,0,True,True
+0232,0232,False,macula toxicity,False,macular,0.26,1.3,False,-1.04,1.0,LE,,2,2,0.39424642923448217,0.5738683587931941,replicate,replicate,0,0,True,True
+0233,0233,False,normal,True,other,0.08,-0.08,False,0.16,0.0,RE,,2,2,0.44484914427980193,0.4846500184496113,replicate,replicate,0,0,True,True
+0234,0234,False,macular dystrophy,False,macular,-0.06,0.0,False,-0.06,0.0,LE,,2,2,0.4820029960512403,0.5421625794164832,replicate,replicate,0,0,True,True
+0235,0235,False,arterio-venous malformation in right thalamus,False,other,1.0,0.8,False,0.19999999999999996,0.0,RE,,2,2,0.5337997593583158,0.46140186662113564,replicate,replicate,0,0,True,True
+0236,0236,False,albinism,False,other,0.3,0.3,False,0.0,0.0,,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0237,0237,False,central nervous system disorder,False,other,0.8,0.7,False,0.10000000000000009,0.0,RE,,3,3,0.6293087718721395,0.7867912909793453,replicate,replicate,0,0,True,True
+0238,0238,False,normal,True,other,0.0,0.0,False,0.0,0.0,,,5,5,0.4788072369044663,0.37227921117935464,replicate,replicate,0,0,True,True
+0239,0239,False,cone-rod dystrophy,False,other,1.3,1.3,False,0.0,0.0,,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0240,0240,False,macular dystrophy,False,macular,0.1,0.0,False,0.1,0.0,RE,,3,3,0.3956616886990421,0.3470917482986509,replicate,replicate,0,0,True,True
+0241,0241,False,normal,True,other,0.22,0.3,False,-0.07999999999999999,0.0,LE,,3,3,0.46826341155688556,0.6205613543633791,replicate,replicate,0,0,True,True
+0242,0242,False,inherited optic atrophy,False,optic,0.18,0.8,False,-0.6200000000000001,1.0,LE,,2,2,0.2567334601630572,0.24991452509290257,replicate,replicate,0,0,True,True
+0243,0243,False,retinitis pigmentosa,False,other,-0.04,-0.04,False,0.0,0.0,,,2,2,0.7249959390705903,0.4368050555085914,replicate,replicate,0,0,True,True
+0244,0244,False,congenital stationary night blindness,False,other,0.52,0.4,False,0.12,0.0,RE,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0245,0245,False,retinitis pigmentosa,False,other,0.0,0.96,False,-0.96,1.0,LE,,2,2,0.7611863224804382,0.29974319821534584,replicate,replicate,0,0,True,True
+0246,0246,False,cone-rod dystrophy,False,other,1.3,0.4,False,0.9,1.0,RE,,2,2,0.5166563385255304,0.47365296822076997,replicate,replicate,0,0,True,True
+0247,0247,False,retinitis pigmentosa,False,other,-0.08,-0.08,False,0.0,0.0,,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0248,0248,False,bilateral optic atrophy,False,optic,1.3,3.0,False,-1.7,1.0,LE,,2,2,0.4511824681618916,0.6755451230525082,replicate,replicate,0,0,True,True
+0249,0249,False,albinism,False,other,0.3,0.3,False,0.0,0.0,,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0250,0250,False,stargardt disease,False,macular,0.2,0.52,False,-0.32,1.0,LE,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0251,0251,False,normal,True,other,0.0,0.0,False,0.0,0.0,,,2,2,0.44741439003197475,0.39989293170980544,replicate,replicate,0,0,True,True
+0252,0332,False,autoimmune retinopathy,False,other,0.0,0.0,False,0.0,0.0,,,3,3,0.5011343126057947,0.597938068522263,replicate,replicate,0,0,True,True
+0253,0253,False,stargardt disease,False,macular,0.78,0.88,False,-0.09999999999999998,0.0,LE,,2,2,0.6978704258193416,0.6189000319924157,replicate,replicate,0,0,True,True
+0254,0254,False,external ophthalmoplegia,False,other,0.04,0.06,False,-0.019999999999999997,0.0,LE,,3,3,0.48361572705909933,0.24673558923191088,replicate,replicate,0,0,True,True
+0255,0255,False,chorioretinopathy birdshot type,False,other,-0.02,-0.04,False,0.02,0.0,RE,,2,2,0.6690047173608034,0.434421671456135,replicate,replicate,0,0,True,True
+0256,0290,False,chorioretinopathy birdshot type,False,other,0.12,0.14,False,-0.020000000000000018,0.0,LE,,3,3,0.3400212163353993,0.3899314668158927,replicate,replicate,0,0,True,True
+0257,0257,False,macular dystrophy,False,macular,,,True,,,,,2,2,0.32233164886293936,0.6320876390292228,replicate,replicate,0,0,False,True
+0258,0258,True,normal,True,other,-0.08,-0.08,False,0.0,0.0,,,2,2,0.5251698286509058,0.40399871785695873,replicate,replicate,0,0,False,False
+0259,0259,False,chorioretinopathy birdshot type,False,other,0.0,0.0,False,0.0,0.0,,,2,2,0.5236405439749119,1.0497555968991557,replicate,replicate,0,0,True,True
+0260,0260,False,nonarteritic anterior ischemic optic neuropathy,False,optic,1.54,0.96,False,0.5800000000000001,1.0,RE,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0261,0261,False,normal,True,other,0.0,0.0,False,0.0,0.0,,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0262,0262,False,normal,True,other,0.06,0.14,False,-0.08000000000000002,0.0,LE,,2,2,0.4629337121138478,0.829031778250869,replicate,replicate,0,0,True,True
+0263,0263,False,normal,True,other,0.2,0.18,False,0.020000000000000018,0.0,RE,,2,2,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0264,0264,False,retinitis pigmentosa,False,other,-0.08,-0.08,False,0.0,0.0,,,2,2,0.37874488153503677,0.2738082709058225,replicate,replicate,0,0,True,True
+0265,0265,False,normal,True,other,0.0,0.0,False,0.0,0.0,,,2,2,0.47784997646086963,0.5000539327225216,replicate,replicate,0,0,True,True
+0266,0266,False,normal,True,other,-0.1,-0.1,False,0.0,0.0,,,2,2,0.3596561438549019,0.2914714348287527,replicate,replicate,0,0,True,True
+0267,0267,False,central serous chorioretinopathy (cscr),False,macular,0.22,1.3,False,-1.08,1.0,LE,,2,2,0.2284615107932178,0.2563920331303604,replicate,replicate,0,0,True,True
+0268,0268,False,normal,True,other,0.5,0.36,False,0.14,0.0,RE,,2,2,0.39493495779162857,0.19755724151810466,replicate,replicate,0,0,True,True
+0269,0269,False,normal,True,other,0.02,0.02,False,0.0,0.0,,,2,2,0.29299015918723575,0.3031731802836309,replicate,replicate,0,0,True,True
+0270,0270,False,cone-rod dystrophy,False,other,0.2,0.22,False,-0.01999999999999999,0.0,LE,,3,3,0.5677098919111688,0.44598054709768864,replicate,replicate,0,0,True,True
+0271,0271,True,orbital ischemia,False,other,0.08,-0.04,False,0.12,0.0,RE,,2,2,0.5556847104962809,0.4098697114213279,replicate,replicate,0,0,False,False
+0272,0300,False,normal,True,other,0.1,0.0,False,0.1,0.0,RE,,2,2,0.22199582375227103,0.22177165920135178,replicate,replicate,0,0,True,True
+0273,0273,False,inherited optic atrophy,False,optic,0.04,1.0,False,-0.96,1.0,LE,,2,2,0.3101093991233582,0.20715722042896564,replicate,replicate,0,0,True,True
+0274,0274,False,normal,True,other,0.1,0.1,False,0.0,0.0,,,2,2,0.527773004707262,0.3989808889917888,replicate,replicate,0,0,True,True
+0275,0275,False,autoimmune retinopathy,False,other,0.1,0.06,False,0.04000000000000001,0.0,RE,,2,2,0.22607853178544218,0.5827614518176533,replicate,replicate,0,0,True,True
+0276,0276,False,cone-rod dystrophy,False,other,1.3,0.92,False,0.38,1.0,RE,,2,2,0.5247947543038234,0.36904049998673855,replicate,replicate,0,0,True,True
+0277,0277,False,normal,True,other,0.0,0.8,False,-0.8,1.0,LE,,2,2,0.49936340679736435,0.3883318314097585,replicate,replicate,0,0,True,True
+0278,0278,False,cone-rod dystrophy,False,other,0.52,0.52,False,0.0,0.0,,,2,2,0.9964077692426663,0.4956864924140731,replicate,replicate,0,0,True,True
+0279,0279,False,retinitis pigmentosa,False,other,0.8,0.0,False,0.8,1.0,RE,,2,2,0.28009819690642124,0.3125819876031275,replicate,replicate,0,0,True,True
+0280,0280,False,retinitis pigmentosa,False,other,,,True,,,,,2,2,0.28470036121493836,0.33714647298890826,replicate,replicate,0,0,False,True
+0281,0281,False,normal,True,other,-0.02,-0.06,False,0.039999999999999994,0.0,RE,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0282,0282,False,macular dystrophy,False,macular,0.08,0.8,False,-0.7200000000000001,1.0,LE,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0283,0283,True,normal,True,other,-0.1,-0.1,False,0.0,0.0,,,2,2,0.5773704159428588,0.3478019740419099,replicate,replicate,0,0,False,False
+0284,0284,False,macular dystrophy,False,macular,0.04,0.04,False,0.0,0.0,,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0285,0285,False,albinoidism,False,other,,,True,,,,,2,2,0.6836008247979427,0.4077387375092688,replicate,replicate,0,0,False,True
+0286,0286,False,retinitis pigmentosa,False,other,0.0,0.12,False,-0.12,0.0,LE,,3,3,0.23762852514316846,0.33622878004348894,replicate,replicate,0,0,True,True
+0287,0287,False,congenital achromatopsia,False,other,0.7,0.7,False,0.0,0.0,,,3,3,0.577482379717612,0.5185616184441117,replicate,replicate,0,0,True,True
+0288,0288,True,macular dystrophy,False,macular,0.8,0.26,False,0.54,1.0,RE,,2,2,0.19482760132645674,0.29844548033248725,replicate,replicate,0,0,False,False
+0289,0289,False,optic neuropathy,False,optic,1.5,1.5,False,0.0,0.0,,,2,2,0.5925428020045498,0.5330349977663186,replicate,replicate,0,0,True,True
+0290,0290,False,chorioretinopathy birdshot type,False,other,0.1,0.16,False,-0.06,0.0,LE,,2,2,0.30328098298641687,0.43752422759948334,replicate,replicate,0,0,True,True
+0291,0291,False,normal,True,other,0.52,0.52,False,0.0,0.0,,,2,2,0.28824325933865746,0.46020581145524536,replicate,replicate,0,0,True,True
+0292,0292,True,retinal toxicity,False,other,0.0,0.0,False,0.0,0.0,,,2,2,0.5152069771544384,0.6763242329746614,replicate,replicate,0,0,False,False
+0293,0293,False,normal,True,other,0.16,-0.04,False,0.2,1.0,RE,,2,2,0.2230448542572933,0.2240746685681928,replicate,replicate,0,0,True,True
+0294,0294,False,anisometropic amblyopia,False,other,0.98,0.14,False,0.84,1.0,RE,RE,2,2,0.2518261219690469,0.4065244955731357,replicate,replicate,0,0,True,True
+0295,0295,False,congenital stationary night blindness,False,other,0.8,0.6,False,0.20000000000000007,1.0,RE,,2,2,0.6030883864335358,0.696459504110452,replicate,replicate,0,0,True,True
+0296,0296,False,retinitis pigmentosa,False,other,0.02,0.0,False,0.02,0.0,RE,,4,4,1.18856262281366,0.9177839322988866,replicate,replicate,0,0,True,True
+0297,0297,False,inherited optic atrophy,False,optic,0.52,0.52,False,0.0,0.0,,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0298,0298,False,cone-rod dystrophy,False,other,0.52,0.3,False,0.22000000000000003,1.0,RE,,2,2,0.3315372436970626,0.7102041256407038,replicate,replicate,0,0,True,True
+0299,0299,False,pseudo retinitis pigmentosa,False,other,1.18,0.0,False,1.18,1.0,RE,,2,2,0.46542288074204313,0.5378344116145805,replicate,replicate,0,0,True,True
+0300,0300,False,normal,True,other,-0.06,-0.06,False,0.0,0.0,,,2,2,0.6799602565664497,0.4517781672901515,replicate,replicate,0,0,True,True
+0301,0301,False,normal,True,other,-0.02,-0.04,False,0.02,0.0,RE,,3,3,0.30872357594692357,0.3319146272703758,replicate,replicate,0,0,True,True
+0302,0302,False,cone-rod dystrophy,False,other,0.4,0.4,False,0.0,0.0,,,2,2,0.20101791905121685,0.3159792253003897,replicate,replicate,0,0,True,True
+0303,0303,False,normal,True,other,0.04,0.16,False,-0.12,0.0,LE,,2,2,1.0325194582822153,0.8601452155269325,replicate,replicate,0,0,True,True
+0304,0304,False,retinitis pigmentosa,False,other,0.1,0.16,False,-0.06,0.0,LE,,2,2,0.30605238611462443,0.7283030633236393,replicate,replicate,0,0,True,True
+0305,0305,False,normal,True,other,0.3,0.3,False,0.0,0.0,,,3,3,0.28364876574045184,0.5753421554541118,replicate,replicate,0,0,True,True
+0306,0306,False,acute macular neuroretinopathy,False,macular,0.02,-0.06,False,0.08,0.0,RE,,2,2,0.5161147743543768,0.3493616519246388,replicate,replicate,0,0,True,True
+0307,0307,False,retinitis pigmentosa,False,other,0.0,0.1,False,-0.1,0.0,LE,,2,2,0.36944385103742583,0.3543033005988951,replicate,replicate,0,0,True,True
+0308,0308,False,inherited optic atrophy,False,optic,-0.02,0.0,False,-0.02,0.0,LE,,2,2,0.9964618394250412,0.25250548783348653,replicate,replicate,0,0,True,True
+0309,0309,False,normal,True,other,-0.06,-0.06,False,0.0,0.0,,,2,2,0.6823364370729236,0.7377382101772151,replicate,replicate,0,0,True,True
+0310,0310,False,normal,True,other,0.0,0.08,False,-0.08,0.0,LE,,2,2,0.4045495149328777,0.3318680573915744,replicate,replicate,0,0,True,True
+0311,0311,True,retinitis pigmentosa,False,other,0.28,0.26,False,0.020000000000000018,0.0,RE,,3,3,0.35549754063356176,0.2836804345987702,replicate,replicate,0,0,False,False
+0312,0312,True,pathologic myopia,False,other,1.1,1.34,False,-0.24,1.0,LE,,2,2,0.5654830075802766,0.3235159707731921,replicate,replicate,0,0,False,False
+0313,0313,False,inherited optic atrophy,False,optic,0.68,0.7,False,-0.019999999999999907,0.0,LE,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0314,0314,False,normal,True,other,0.3,0.2,False,0.09999999999999998,0.0,RE,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0315,0315,False,normal,True,other,-0.02,-0.08,False,0.06,0.0,RE,,3,3,0.4925367016476519,0.44414306916962804,replicate,replicate,0,0,True,True
+0316,0316,False,affectation of the chiasm,False,optic,-0.04,-0.08,False,0.04,0.0,RE,,2,2,1.3398575791198908,1.1130782776934798,replicate,replicate,0,0,True,True
+0317,0317,False,retinitis pigmentosa,False,other,0.14,0.12,False,0.020000000000000018,0.0,RE,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True
+0318,0318,False,chorioretinopathy birdshot type,False,other,0.06,0.06,False,0.0,0.0,,,2,2,0.34624850284918335,0.4875613262760683,replicate,replicate,0,0,True,True
+0319,0319,False,autoimmune retinopathy,False,other,-0.08,0.02,False,-0.1,0.0,LE,,2,2,0.24985532374579167,0.5039358255440369,replicate,replicate,0,0,True,True
+0320,0320,False,albinism,False,other,0.46,0.16,False,0.30000000000000004,1.0,RE,,2,2,0.40664418138089764,1.205380668965851,replicate,replicate,0,0,True,True
+0321,0321,False,stargardt disease,False,macular,0.66,0.48,False,0.18000000000000005,0.0,RE,,3,3,0.6130350861405914,0.5595123278250727,replicate,replicate,0,0,True,True
+0322,0322,False,central serous chorioretinopathy (cscr),False,macular,-0.02,-0.08,False,0.06,0.0,RE,,2,2,0.2523042679136344,0.356230205275866,replicate,replicate,0,0,True,True
+0323,0323,False,macular dystrophy,False,macular,,,True,,,,,2,2,0.35479429027378945,0.36931873223543343,replicate,replicate,0,0,False,True
+0324,0324,False,torpedo maculopathy,False,macular,0.2,0.12,False,0.08000000000000002,0.0,RE,,3,3,0.39459813469727384,0.5697574734293173,replicate,replicate,0,0,True,True
+0325,0325,False,inherited optic atrophy,False,optic,0.4,0.56,False,-0.16000000000000003,0.0,LE,,2,2,0.6888608090760747,0.6125154596210897,replicate,replicate,0,0,True,True
+0326,0326,True,normal,True,other,-0.04,-0.04,False,0.0,0.0,,,2,2,0.545455582326544,0.5105214464345271,replicate,replicate,0,0,False,False
+0327,0327,False,normal,True,other,0.0,-0.06,False,0.06,0.0,RE,,2,2,0.4303909191568504,0.33050368085865983,replicate,replicate,0,0,True,True
+0328,0328,False,normal,True,other,-0.02,-0.02,False,0.0,0.0,,,2,2,0.23332449537989136,0.3192795547558315,replicate,replicate,0,0,True,True
+0329,0271,True,orbital ischemia,False,other,0.1,0.0,False,0.1,0.0,RE,,2,2,1.2878545778930257,0.6340476692037107,replicate,replicate,0,0,False,False
+0330,0330,False,normal,True,other,,,True,,,,,2,2,0.14104014177287694,0.2816823293047364,replicate,replicate,0,0,False,True
+0331,0331,False,macular dystrophy,False,macular,0.0,0.0,False,0.0,0.0,,,2,2,0.4471309792870128,0.3931813220520929,replicate,replicate,0,0,True,True
+0332,0332,False,autoimmune retinopathy,False,other,0.02,0.0,False,0.02,0.0,RE,,3,3,0.3538680916208593,0.33100223604871937,replicate,replicate,0,0,True,True
+0333,0333,True,x linked retinoschisis,False,other,1.0,0.52,False,0.48,1.0,RE,,2,2,0.4433074731699146,0.2895906262312737,replicate,replicate,0,0,False,False
+0334,0334,False,normal,True,other,-0.1,-0.06,False,-0.04000000000000001,0.0,LE,,2,2,0.3490568393695375,0.32451948871653885,replicate,replicate,0,0,True,True
+0335,0335,False,retinitis pigmentosa,False,other,0.0,0.0,False,0.0,0.0,,,2,2,0.5631075012175598,0.4940647144447721,replicate,replicate,0,0,True,True
+0336,0336,False,normal,True,other,0.0,0.0,False,0.0,0.0,,,1,1,0.42699476021722044,0.40399871785695873,pooled,pooled,0,0,True,True

@@ -1,0 +1,3 @@
+stratum,n,n_pos,normal_frac,family_other,family_macular,family_optic,pos_family_other,pos_family_macular,pos_family_optic
+low_snr,123,41,0.13008130081300814,84,28,11,22,15,4
+high_snr,168,28,0.42857142857142855,119,34,15,12,9,7
