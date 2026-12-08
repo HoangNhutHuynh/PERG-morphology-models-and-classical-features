@@ -1,0 +1,12 @@
+{
+ "n_records": 336,
+ "age_missing": 0,
+ "sex_missing": 0,
+ "sex_values": {
+  "Female": 176,
+  "Male": 160
+ },
+ "age_min": 4.0,
+ "age_max": 86.0,
+ "note": "age at visit and sex from participants_info.csv; no imputation applied; scaling inside cvlib candidate pipelines (StandardScaler fitted on training folds)"
+}
