@@ -1,0 +1,120 @@
+{
+ "n_records": 20,
+ "n_patients": 20,
+ "observed_G4": 6,
+ "null_trials_total": 100,
+ "null_rejections_total": 6,
+ "expected": {
+  "raw_rates": 1.2000000000000002,
+  "smoothed_rates": 2.666666666666667,
+  "pooled_rate": 1.2
+ },
+ "tail": {
+  "raw_rates_poisson_binomial": 0.0,
+  "smoothed_rates_poisson_binomial": 0.03501422814887919,
+  "pooled_rate_binomial": 0.0008685399713317886,
+  "nominal_0.05_binomial": 0.0003292943245282763
+ },
+ "reject_by_group": {
+  "G4_normal": 3,
+  "G4_abnormal": 3,
+  "orig_normal": 8,
+  "orig_abnormal": 4,
+  "fisher_p_G4": 1.0
+ },
+ "q_uncertainty": {
+  "resampled_raw_tail_q": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "jeffreys_tail_q": [
+   0.0018434271101232516,
+   0.023809322821359336,
+   0.1370170619513703
+  ],
+  "jeffreys_share_tail_below_0.05": 0.7704,
+  "jeffreys_predictive_P_S_ge_obs": 0.0348,
+  "jeffreys_predictive_mean_S": 2.6468
+ },
+ "B50_resolution": {
+  "p_values_G4": [
+   0.0196,
+   0.0392,
+   0.098,
+   0.1176,
+   0.1765,
+   0.2353,
+   0.3137,
+   0.3922,
+   0.5294,
+   0.6667,
+   0.7255,
+   0.8627,
+   0.902,
+   1.0
+  ],
+  "n_at_r0": 3,
+  "n_at_r1": 3,
+  "n_at_r2": 0
+ },
+ "power": {
+  "2": {
+   "n": 60,
+   "nominal_rejected": 8,
+   "nominal_wilson": [
+    0.0691410948058697,
+    0.24165159676499615
+   ],
+   "matched_rejected": 8,
+   "matched_wilson": [
+    0.0691410948058697,
+    0.24165159676499615
+   ],
+   "median_R_obs": 1.0500968705782827
+  },
+  "4": {
+   "n": 60,
+   "nominal_rejected": 5,
+   "nominal_wilson": [
+    0.03612045660173076,
+    0.1806894201833441
+   ],
+   "matched_rejected": 5,
+   "matched_wilson": [
+    0.03612045660173076,
+    0.1806894201833441
+   ],
+   "median_R_obs": 1.0496451983652029
+  },
+  "null_median_R_obs": 0.9430995877221059,
+  "matched_threshold_p": 0.0392156862745098
+ },
+ "absorption": {
+  "eta_local": [
+   0.8322753615624441,
+   0.8956467144482636,
+   0.9329835704541893
+  ],
+  "resid_frac_2": [
+   0.41948389492647953,
+   0.5949640261190672,
+   2.140542222069655
+  ],
+  "R_noisefree_2": [
+   0.2759022745709083,
+   0.32858160487155474,
+   0.6230974555377677
+  ],
+  "resid_frac_4": [
+   0.43144620516117105,
+   0.496947705649299,
+   0.7777498965016679
+  ],
+  "R_noisefree_4": [
+   0.5596179892981763,
+   0.6005977292316995,
+   0.7512560285009855
+  ]
+ }
+}

@@ -4,20 +4,19 @@
 """BEAM-PERG frozen configuration.
 
 Every constant here mirrors the pre-specified study plan
-(v1.0, 2026-11-23).
-Changing any value after the plan freeze is a protocol deviation.
+("BEAM-PERG — Kế hoạch thí nghiệm cố định trước (study plan).md", v1.0, 2026-11-23).
+Changing any value after the plan freeze is a protocol deviation -> log it in the plan's Deviation log.
 """
 from dataclasses import dataclass, field, asdict
-import os
 from pathlib import Path
 
 # ---------------------------------------------------------------- paths
 CODE_DIR = Path(__file__).resolve().parent
-PROJECT_DIR = CODE_DIR.parent                       # beam_perg/
-# PERG-IOBA v1.0.0 from PhysioNet; override the location with the PERG_IOBA_DIR environment variable.
-DATASET_DIR = Path(os.environ.get("PERG_IOBA_DIR", PROJECT_DIR.parent / "data" / (
+PROJECT_DIR = CODE_DIR.parent                       # "Đề xuất 1 — BEAM-PERG"
+DATASET_DIR = PROJECT_DIR.parent / (
     "a-comprehensive-dataset-of-pattern-electroretinograms-for-ocular-"
-    "electrophysiology-research-the-perg-ioba-dataset-1.0.0")))
+    "electrophysiology-research-the-perg-ioba-dataset-1.0.0"
+)
 CSV_DIR = DATASET_DIR / "csv"
 RESULTS_DIR = PROJECT_DIR / "results"               # all numeric outputs (JSON/CSV/NPZ)
 FIGS_DIR = RESULTS_DIR / "figs"                     # only written when --figures is passed

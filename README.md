@@ -2,7 +2,7 @@
 
 Code accompanying the manuscript
 
-> **Mechanistic and inter-ocular models of the pattern electroretinogram do not improve on classical features in a public dataset**
+> **Validation and incremental discrimination of model-based pattern electroretinogram features: a PERG-IOBA benchmark**
 > (under review at *Biomedical Signal Processing and Control*).
 
 Code author: **Hoang Nhut Huynh**
@@ -11,10 +11,11 @@ Code author: **Hoang Nhut Huynh**
 
 ## Summary
 
-Two new morphology-dependent methods were tested on the public PERG-IOBA dataset (336 records, 304 patients), each against decision rules fixed before its primary outcomes were computed:
+Two morphology-dependent methods were tested on the public PERG-IOBA dataset (336 records, 304 patients) against decision rules fixed in advance, and the validation procedures themselves were tested by simulation.
 
-- **BEAM-PERG**, a mechanistic three-pathway generative model of the PERG designed for simulation-based inference. Only its pilot gate (posterior predictive check on 20 pilot records) was evaluated; it failed in 12 of 20 records, including 8 of 10 normal records, and the study stopped under its pre-specified rule.
-- **IOTA**, an inter-ocular transfer operator that maps one eye's response onto the other's. It failed its pilot gate (held-out error ratio 1.51) and, by an author decision taken before any primary result was seen, was still run through the primary analysis. It did not exceed six comparators for detecting visual-acuity asymmetry (AUROC 0.635 versus 0.555 to 0.659), and adding it to classical features did not improve the macro-average AUROC in six disease-versus-healthy tasks.
+- **BEAM-PERG**, a mechanistic three-pathway generative model. Its pilot goodness-of-fit check rejected 12 of 20 records, but the same check rejected correctly specified synthetic records at 35.5% (nominal 5%). A matched procedure (G4) reached 6%, rejected 6 of 20 pilot records and had low power; model adequacy is undetermined.
+- **IOTA**, an inter-ocular transfer operator. It failed cross-replicate prediction (error ratio 1.51); under independent simulated noise it was closer to the truth than a zero estimate in at most 5% of phantoms at SNR 2. For visual-acuity asymmetry (291 records, 73 positive) it reached AUROC 0.631, against 0.558 to 0.661 for six comparators, 0.644 for response amplitude, 0.631 for worse-eye SNR and 0.669 for age and sex; adding it to age, sex and amplitude changed the AUROC by -0.003 (95% CI -0.036 to 0.030).
+- Both neural comparators changed their predictions when the eyes were swapped, although the endpoint is symmetric.
 
 A label-free census showed that 42.9% of records have a worse eye whose replicate-averaged SNR is below 2.
 
@@ -27,6 +28,10 @@ beam_perg/
 iota/
   code/        IOTA operator, comparators C1 to C6, nested CV, phantoms, SNR analyses
   results/     numeric outputs (JSON/CSV/TXT) for every reported number
+archive_v1_69pos/
+               code and outputs of the first submission (69 positive records, before the label
+               correction), kept unchanged so that the original analysis can be compared with the
+               corrected one
 data/          place the PERG-IOBA dataset here (not included, see data/README.md)
 graphical_abstract/
 ```
@@ -58,6 +63,9 @@ All commands are run from the corresponding `code/` folder.
 | 00 | `python 00_prep_data.py` | cohort, patient clusters, pilot ids (seed 20261123), per-eye noise estimates |
 | 01 | `python 01_pilot_ppc.py` | pilot posterior predictive check (`results/pilot/`) |
 | 02 to 06 | `02_train_npe.py`, `03_sbc_g0_g1.py`, `04_infer_real.py`, `05_cv_eval.py`, `06_phantom_g2.py` | planned NPE pipeline; not run, because the pilot gate failed |
+| 07 | `python 07_gof_calibration.py --reps 10 --n-boot 100 --pilot-boot 1000 --n-jobs 12` | false-rejection rate of the original check (G0), power, pilot with 1000 draws (`results/gof_calibration/`) |
+| 08 | `python 08_gof_factorial.py --configs G1 G2 G3 G4 --reps 5 --n-boot 50`; then `--configs G4 --bumps 2 4 --reps 3` and `--configs G4 --pilot`; `--seed-offset k` repeats the pilot with independent draws | matched procedures G1 to G4, oracle diagnostics, power, pilot (`results/gof_factorial/`) |
+| 09 | `python 09_g4_audit.py` | per-record null rates, rate uncertainty, B = 50 resolution, bump absorption |
 
 `results/pilot_v1_rejected`, `pilot_v1.1_rejected` and `pilot_v1.2_preD5` keep the outputs of the earlier simulator versions and of the check before the post hoc drift correction described in the paper.
 
@@ -84,7 +92,26 @@ All commands are run from the corresponding `code/` folder.
 | 22 | `python 22_s3_amplitude.py` | amplitude baseline in the six disease-versus-healthy tasks |
 | 09, 12 | `python 12_paper_figures.py` | figures, read from saved results only |
 
-Steps 13 to 22 were added after the main results and are reported as exploratory in the paper.
+| 23 to 26 | `23_nested_incremental.py` to `26_phantom_v2.py` | first revision: nested models, post hoc OOF checks, SNR estimators, shared-template phantoms (superseded by 27) |
+| 27 | `python 27_phantom_v3.py --n-jobs 12` | phantoms with independent noise, Jacobian, multistart, drift |
+| 28 | `python 28_classification_controls.py --n-jobs 12` | label and split control, fold-wise pooled sigma, amplitude, shape, SNR and demographic baselines |
+| 29 | `python 29_estimand_checks.py` | AUROC estimands, cross-stratum share, Brier skill |
+| 30 | `python 30_cnn_symmetry.py --gpu 1` | eye-order and replicate-order invariance of C3 and C4 |
+| 31, 32 | `31_pilot_diagnostics.py`, `32_measurement_checks.py` | label-free pilot cross-phase alternatives; SNR interval coverage, detrending, S6 null |
+| 33 | `python 33_demographic_nested.py --n-jobs 12` | nested models with age and sex |
+| 34, 35 | `34_post_checks.py`, `35_rev3_figures.py` | summaries of saved outputs; Fig. 3 and Fig. 4 of the revised paper |
+
+Analyses are of four kinds: originally planned (IOTA steps 00 to 12, BEAM-PERG 00 and 01), technical corrections (the label rounding in 00, rerun through 04 to 22), post hoc diagnostics (BEAM-PERG 07 to 09) and exploratory extensions (IOTA 13 to 35). Steps 13 onward were added after the main results; outputs of the original analysis are kept in `archive_v1_69pos/`.
+
+## Environment used for the reported results
+
+Python 3.11.9 (Windows 10, Anaconda), numpy 2.4.6, pandas 2.2.2, scipy 1.17.1, scikit-learn 1.9.1, torch 2.15.0+cu134 (one RTX A4000 for C3 and C4). Every output JSON records its own timestamp, package versions, seed and configuration.
+
+**Splits depend on the scikit-learn version.** `StratifiedGroupKFold(shuffle=True)` gives different folds under different scikit-learn versions (observed between 1.7.2 and 1.9.1). The outer folds used in training are saved in the `fold` column of every out-of-fold file and are authoritative; post hoc scripts read them and do not rebuild them. Inner folds are generated inside `cvlib.select_and_fit` from the seed and are reproducible only under scikit-learn 1.9.1. `requirements-lock.txt` pins the versions recorded in the run metadata.
+
+## Release
+
+Version tag, commit hash and archive DOI: [to be added by the authors at submission].
 
 ## Fixed conventions
 

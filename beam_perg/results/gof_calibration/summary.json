@@ -1,0 +1,55 @@
+{
+  "type1": {
+    "n_trials": 200,
+    "rejection_rate": 0.355,
+    "se": 0.033836001536824645,
+    "by_K": {
+      "1+1": 0.6,
+      "2+2": 0.33125,
+      "3+3": 0.0
+    },
+    "by_record_max": 1.0
+  },
+  "power": {
+    "2.0": {
+      "n_trials": 100,
+      "rejection_rate": 0.49
+    },
+    "4.0": {
+      "n_trials": 100,
+      "rejection_rate": 0.81
+    }
+  },
+  "pilot_recheck": {
+    "n_boot": 1000,
+    "n_rejected": 13,
+    "n_rejected_original": 12,
+    "n_within_2se_of_alpha": 1
+  },
+  "meta": {
+    "timestamp_utc": "2026-12-05T07:29:45.447361+00:00",
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "git_commit": "no git repo",
+    "seed": 707,
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.2.2",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.1",
+      "torch": "2.15.0+cu134",
+      "sbi": "not installed",
+      "xgboost": "not installed"
+    },
+    "config": {
+      "reps": 10,
+      "n_boot": 100,
+      "pilot_boot": 1000,
+      "bumps": [
+        2.0,
+        4.0
+      ],
+      "n_jobs": 12
+    }
+  }
+}
