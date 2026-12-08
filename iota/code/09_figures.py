@@ -24,7 +24,7 @@ import pandas as pd
 import config
 
 R = config.RESULTS_DIR
-BEAM = config.PROJECT_DIR.parent / "beam_perg" / "results" / "pilot"
+BEAM = config.PROJECT_DIR.parent / "Đề xuất 1 — BEAM-PERG" / "results" / "pilot"
 OUT = config.FIGS_DIR / "paper"
 WONG = ["#000000", "#E69F00", "#56B4E9", "#009E73", "#F0E442", "#0072B2", "#D55E00", "#CC79A7"]
 NAMES = {"iota": "IOTA", "c1": "C1 diff", "c2": "C2 ratio", "c3": "C3 Siamese", "c4": "C4 CNN",

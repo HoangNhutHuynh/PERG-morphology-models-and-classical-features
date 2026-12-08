@@ -22,7 +22,7 @@ import config
 import metrics
 from utils import run_metadata, save_json
 
-BEAM = config.PROJECT_DIR.parent / "beam_perg" / "results" / "pilot"
+BEAM = config.PROJECT_DIR.parent / "Đề xuất 1 — BEAM-PERG" / "results" / "pilot"
 OUT = config.RESULTS_DIR / "intervals"
 N_BOOT = 2000
 SEED = 20261125

@@ -36,6 +36,7 @@ import pandas as pd
 from joblib import Parallel, delayed
 
 import config
+import comparators
 import cvlib
 import data
 import metrics
@@ -125,7 +126,9 @@ def main():
     ap.add_argument("--n-jobs", type=int, default=4)
     ap.add_argument("--limit", type=int, default=0, help="smoke test: first N records only")
     ap.add_argument("--noise-seed", type=int, default=0, help="noise realization; 0 = original run")
+    ap.add_argument("--gpu", default=None, help=comparators.GPU_HELP)
     a_ = ap.parse_args()
+    comparators.set_gpu(a_.gpu)
     t0 = time.time()
     co = cvlib.Cohort("primary")
     if a_.subset == "high":

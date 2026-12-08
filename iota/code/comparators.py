@@ -6,6 +6,8 @@
 All feature comparators receive the same input as IOTA: zero-referenced, drift-detrended
 mean waveforms of each eye. Primary features are swap-invariant (|differences|), like IOTA's.
 """
+import os
+
 import numpy as np
 from scipy.signal import welch
 
@@ -136,11 +138,35 @@ def make_stacked_cnn(seed, in_ch=2 * config.K_MAX):
     return nn.Sequential(_encoder(in_ch, 64), nn.ReLU(), nn.Dropout(0.3), nn.Linear(64, 1))
 
 
+GPU_HELP = "GPU for C3/C4: 0, 1, ..., a list such as 0,1 (seeds alternate over the list), or cpu; default: first GPU"
+
+
+def set_gpu(sel):
+    """Store the --gpu choice in the environment so joblib worker processes inherit it."""
+    if sel is not None:
+        os.environ["PERG_GPU"] = str(sel)
+
+
+def torch_device(seed):
+    """Device from PERG_GPU (see GPU_HELP). Unset -> 'cuda' if available, else 'cpu'."""
+    import torch
+    sel = os.environ.get("PERG_GPU", "").strip().lower()
+    if sel == "cpu" or not torch.cuda.is_available():
+        return "cpu"
+    if not sel:
+        return "cuda"
+    ids = [int(s) for s in sel.split(",")]
+    bad = [i for i in ids if i >= torch.cuda.device_count()]
+    if bad:
+        raise SystemExit(f"--gpu {sel}: GPU {bad} not found ({torch.cuda.device_count()} visible)")
+    return f"cuda:{ids[seed % len(ids)]}"
+
+
 def train_torch_classifier(model, X, y, seed, epochs=60, lr=1e-3):
     """X: (n, C, N); returns predict(Xnew) -> probabilities. Fixed recipe (no inner tuning)."""
     import torch
     torch.manual_seed(seed)
-    dev = "cuda" if torch.cuda.is_available() else "cpu"
+    dev = torch_device(seed)
     model = model.to(dev)
     Xt = torch.as_tensor(X, dtype=torch.float32, device=dev)
     yt = torch.as_tensor(y, dtype=torch.float32, device=dev)

@@ -21,6 +21,7 @@ import pandas as pd
 from scipy.stats import spearmanr
 
 import config
+import comparators
 import cvlib
 import data
 from utils import run_metadata, save_json, set_seeds
@@ -128,4 +129,7 @@ def main(figures=False):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--figures", action="store_true", help="also save PNG figures (off by default)")
-    main(**vars(ap.parse_args()))
+    ap.add_argument("--gpu", default=None, help=comparators.GPU_HELP)
+    args = vars(ap.parse_args())
+    comparators.set_gpu(args.pop("gpu"))
+    main(**args)

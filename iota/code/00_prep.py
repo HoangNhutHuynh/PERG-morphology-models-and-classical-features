@@ -56,7 +56,8 @@ def main():
 
     both_eyes = (rec["K_RE"] > 0) & (rec["K_LE"] > 0)
     rec["y_asym"] = np.where(rec["va_missing"], np.nan,
-                             (rec["dva"].abs() >= config.VA_ASYM_THRESHOLD).astype(float))
+                             (rec["dva"].abs().round(6) >= config.VA_ASYM_THRESHOLD).astype(float))
+    # round(6): VA is stored to 0.01 logMAR; 1.00 - 0.80 = 0.19999999999999996 must count as 0.2 (R2-03)
     rec["worse_eye"] = np.where(rec["dva"] > 0, "RE", np.where(rec["dva"] < 0, "LE", ""))
     rec["family"] = rec["label"].map(data.diagnosis_family)
     rec["eligible_primary"] = ~rec["in_pilot_patient"] & ~rec["va_missing"] & both_eyes

@@ -110,6 +110,12 @@ def objective(R, L, hp, variant="full"):
         a, b = v[:M], v[M:]
         if variant == "a2_one_way":
             res = transform(R, a, b, B, 1.0) - L
+        elif variant == "x_cross":
+            # revision: cross-replicate loss, mean over pairs i != j of <res_i, res_j>; with
+            # independent replicate noise its expectation has no transformed-noise term (K >= 2)
+            res = project(transform(R, a, b, B, 0.5) - transform(L, a, b, B, -0.5))
+            G = res @ res.T
+            return float((G.sum() - np.trace(G)) / (K * (K - 1) * E))
         else:
             res = transform(R, a, b, B, 0.5) - transform(L, a, b, B, -0.5)
         res = project(res)
@@ -146,6 +152,30 @@ def estimate(R, L, hp, variant="full"):
     v[free] = res.x
     lo = np.array([b[0] for b in bnd])
     hi = np.array([b[1] for b in bnd])
+    at_bound = int(np.sum((np.abs(res.x - lo) < 1e-6) | (np.abs(res.x - hi) < 1e-6)))
+    return {"v": v, "r_hat": data_term(v), "r0": data_term(np.zeros(2 * M)), "J": float(res.fun),
+            "n_at_bound": at_bound, "success": bool(res.success), "n_pairs": int(K)}
+
+
+def gauge_basis(M):
+    """(M, M-1) orthonormal basis of the zero-sum subspace 1'b = 0 (the warp is invariant to b + c 1)."""
+    U = np.linalg.svd(np.eye(M) - 1.0 / M)[0]
+    return U[:, :M - 1]
+
+
+def estimate_gauge(R, L, hp, variant="full", x0=None):
+    """Revision (post-review extension): same objective with the warp coefficients constrained to
+    1'b = 0 through b = Q eta, so no estimate carries the unidentifiable constant mode. Box on
+    a as before and on eta (+-COEF_BOUND_BETA). Returns the same dict as estimate()."""
+    J_full, data_term, free, bounds, M, K = objective(R, L, hp, variant)
+    Q = gauge_basis(M)
+    to_v = lambda u: np.r_[u[:M], Q @ u[M:]]
+    bnd = [(-config.COEF_BOUND_ALPHA, config.COEF_BOUND_ALPHA)] * M + [(-config.COEF_BOUND_BETA, config.COEF_BOUND_BETA)] * (M - 1)
+    u0 = np.zeros(2 * M - 1) if x0 is None else np.r_[x0[:M], Q.T @ x0[M:]]
+    res = minimize(lambda u: J_full(to_v(u)), u0, method="L-BFGS-B", jac="3-point", bounds=bnd,
+                   options={"maxiter": config.MAXITER, "ftol": config.FTOL, "gtol": config.GTOL})
+    v = to_v(res.x)
+    lo = np.array([b[0] for b in bnd]); hi = np.array([b[1] for b in bnd])
     at_bound = int(np.sum((np.abs(res.x - lo) < 1e-6) | (np.abs(res.x - hi) < 1e-6)))
     return {"v": v, "r_hat": data_term(v), "r0": data_term(np.zeros(2 * M)), "J": float(res.fun),
             "n_at_bound": at_bound, "success": bool(res.success), "n_pairs": int(K)}

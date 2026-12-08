@@ -1,7 +1,7 @@
 # Copyright (c) 2026 Hoang Nhut Huynh
 # Author: Hoang Nhut Huynh
 # PERG-IOBA morphology models (BEAM-PERG and IOTA). Released under the MIT License.
-"""Step 07 — G0-c: dataset-wide SNR census (revised analysis plan v2 §4). STRICTLY LABEL-FREE.
+"""Step 07 — G0-c: dataset-wide SNR census (Chiến lược v2 §4). STRICTLY LABEL-FREE.
 
 Reads only the signal files (csv/0001.csv ...); never opens participants_info.csv.
 Per record and eye:
@@ -13,7 +13,7 @@ Per record and eye:
   n_eff        effective number of independent samples in a residual (autocorrelation,
                truncated at the first non-positive lag) -> df_eff of sigma^2 = (K-1) * n_eff
 K = 1 eyes use the pooled sigma (median over K >= 2 eyes of the same side); flagged.
-Pre-specified "extinguished / unreliable" threshold (revised analysis plan v2): snr_mean < 2. Also
+Pre-specified "extinguished / unreliable" threshold (Chiến lược v2): snr_mean < 2. Also
 reported: < 1 and < 3.
 Purpose: (a) how much of PERG-IOBA carries waveform information at all; (b) test the reviewer's
 "df = 1 for K = 2" claim against the measured df_eff.

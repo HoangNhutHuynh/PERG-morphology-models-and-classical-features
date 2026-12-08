@@ -1,7 +1,7 @@
 # Copyright (c) 2026 Hoang Nhut Huynh
 # Author: Hoang Nhut Huynh
 # PERG-IOBA morphology models (BEAM-PERG and IOTA). Released under the MIT License.
-"""Step 10 — inter-phase latency jitter vs SNR (saves the ad-hoc check behind an internal review note).
+"""Step 10 — inter-phase latency jitter vs SNR (saves the ad-hoc check behind 'Phản biện Signed-WFR.md' §1).
 
 STRICTLY LABEL-FREE: reads only the signal files and the label-free SNR census (07).
 For every eye with K >= 2 QC-passed phases:
@@ -9,7 +9,7 @@ For every eye with K >= 2 QC-passed phases:
                sum_t a[t] b[t+lag] of drift-detrended phase 1 (a) and phase 2 (b); positive = phase 2 later
   lag_ms_pearson   sensitivity: lag maximising the Pearson correlation of the overlapping parts
   corr0, corr_best   Pearson overlap correlation at lag 0 and at the Pearson-best lag
-Note: the numbers first quoted in an internal review note came from an unsaved ad-hoc run;
+Note: the numbers first quoted in 'Phản biện Signed-WFR.md' came from an unsaved ad-hoc run;
 this script is the saved definition and its outputs supersede them.
   p2p_gain     p2p(mean of phase 1 and lag-aligned phase 2) / p2p(unaligned mean) - 1
 Strata use the per-phase SNR (snr_phase) from 07_snr_census: <1, 1-2, 2-3, >=3.

@@ -35,7 +35,7 @@ from sklearn.metrics import roc_auc_score, roc_curve
 import config
 
 R = config.RESULTS_DIR
-BEAM = config.PROJECT_DIR.parent / "beam_perg" / "results" / "pilot"
+BEAM = config.PROJECT_DIR.parent / "Đề xuất 1 — BEAM-PERG" / "results" / "pilot"
 OUT = config.FIGS_DIR / "paper"
 COL, TWO = 3.5, 7.16                      # IEEE column widths (in)
 MIN_PT = 7.0                              # legibility floor at print size
@@ -477,7 +477,7 @@ def fig5():
     axB.set_yticks([0, 1], [r[0] for r in rows])
     axB.set_ylim(-0.5, 1.9)
     axB.set_xlim(-0.08, 0.12)
-    axB.set_xlabel("Incremental ΔAUROC (95% CI)")
+    axB.set_xlabel("Paired ΔAUROC (95% CI)")
     axB.tick_params(axis="y", length=0)
     axB.spines["left"].set_visible(False)
     plabel(axB, "B")
@@ -569,7 +569,7 @@ def fig6():
         axB.plot([-0.025, 0.025], [yb * d / 1.1, yb * d * 1.1], transform=axB.get_yaxis_transform(), color="#000000",
                  lw=0.6, clip_on=False, zorder=5)
     axB.set_xlim(0.49, 0.71)
-    axB.set_xlabel("Seed-averaged AUROC (Fig. 4A)")
+    axB.set_xlabel("Seed-averaged AUROC (Fig. 5A)")
     axB.set_ylabel("Mean NS, common gain")
     plabel(axB, "B")
     save(fig, "Fig6_invariance_tradeoff", TWO)
@@ -748,7 +748,7 @@ def figS7():
 def _beam_simulator():
     """Import the BEAM-PERG simulator without clashing with this project's config/data modules."""
     import sys
-    code = config.PROJECT_DIR.parent / "beam_perg" / "code"
+    code = config.PROJECT_DIR.parent / "Đề xuất 1 — BEAM-PERG" / "code"
     saved = {k: sys.modules.pop(k) for k in ("config", "data", "utils", "simulator") if k in sys.modules}
     sys.path.insert(0, str(code))
     try:

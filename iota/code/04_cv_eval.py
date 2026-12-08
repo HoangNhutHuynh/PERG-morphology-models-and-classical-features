@@ -40,7 +40,7 @@ from utils import run_metadata, save_json, set_seeds
 
 OUT = config.RESULTS_DIR / "cv"
 SEED0 = 444
-S8_THRESHOLD = 2.0            # worse-eye SNR of the mean waveform (07_snr_census, revised analysis plan v2)
+S8_THRESHOLD = 2.0            # worse-eye SNR of the mean waveform (07_snr_census, Chiến lược v2)
 
 
 def per_seed_metrics(oof, key):
@@ -306,4 +306,7 @@ if __name__ == "__main__":
     ap.add_argument("--n-jobs", type=int, default=1,
                     help="parallel CV seeds (and S3 task x seed); -1 = all cores. Same results.")
     ap.add_argument("--figures", action="store_true", help="also save PNG figures (off by default)")
-    main(**vars(ap.parse_args()))
+    ap.add_argument("--gpu", default=None, help=comparators.GPU_HELP)
+    args = vars(ap.parse_args())
+    comparators.set_gpu(args.pop("gpu"))
+    main(**args)
