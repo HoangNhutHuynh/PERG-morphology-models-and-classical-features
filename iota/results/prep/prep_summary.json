@@ -4,19 +4,19 @@
   "n_pilot_records": 20,
   "n_records_in_pilot_patients": 28,
   "n_eligible_primary": 291,
-  "n_positive": 69,
-  "n_negative": 222,
+  "n_positive": 73,
+  "n_negative": 218,
   "n_eligible_ovh": 308,
   "n_unilateral_eligible": 7,
   "positives_by_family": {
-    "other": 34,
-    "macular": 24,
+    "other": 37,
+    "macular": 25,
     "optic": 11
   },
   "excluded_phases_total": 0,
   "sigma_pooled_uV": {
     "RE": 0.42699476021722044,
-    "LE": 0.40399871785695873
+    "LE": 0.4039987178569588
   },
   "n_eyes_identical_replicates_sigma0": {
     "RE": 2,
@@ -29,17 +29,17 @@
     "no_pilot_in_eligible": true
   },
   "meta": {
-    "timestamp_utc": "2026-11-24T04:33:09.119979+00:00",
-    "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
-    "platform": "Windows-11-10.0.26200-SP0",
-    "git_commit": "aa60a6cc92b3fba5e8eb82a31885411bf5276002",
+    "timestamp_utc": "2026-12-05T04:34:00.636341+00:00",
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "git_commit": "d426f324f513630c9cc2ef3784f358f8c5ec6ce1",
     "seed": 20261123,
     "packages": {
-      "numpy": "2.5.3",
-      "pandas": "3.0.5",
-      "scipy": "1.18.1",
+      "numpy": "2.4.6",
+      "pandas": "2.2.2",
+      "scipy": "1.17.1",
       "scikit-learn": "1.9.1",
-      "torch": "2.15.0",
+      "torch": "2.15.0+cu134",
       "sbi": "not installed",
       "xgboost": "not installed"
     },

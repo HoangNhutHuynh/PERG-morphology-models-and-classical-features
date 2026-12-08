@@ -1,0 +1,52 @@
+{
+  "worse_eye_below_2": {
+    "observed": [
+      144,
+      336,
+      0.42857142857142855
+    ],
+    "floor_corrected": [
+      160,
+      336,
+      0.47619047619047616
+    ],
+    "cross_replicate_or_floor": [
+      159,
+      336,
+      0.4732142857142857
+    ]
+  },
+  "replicate_sigma_records_only": {
+    "n": 285,
+    "observed": 0.43157894736842106,
+    "cross_replicate": 0.47719298245614034
+  },
+  "stratum_uncertain": {
+    "ci_straddles_2": 87,
+    "n": 336,
+    "note": "worse-eye 95% interval from the chi-square interval of sigma^2; pooled eyes have none"
+  },
+  "nu_eff_K2_median_toeplitz": 26.20072968874281,
+  "relative_se_sigma_at_median_nu": 0.13814281732413508,
+  "cross_negative_eyes": 37,
+  "meta": {
+    "timestamp_utc": "2026-12-05T04:30:08.626786+00:00",
+    "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+    "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+    "git_commit": "d426f324f513630c9cc2ef3784f358f8c5ec6ce1",
+    "seed": 0,
+    "packages": {
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.7.2",
+      "torch": "not installed",
+      "sbi": "not installed",
+      "xgboost": "not installed"
+    },
+    "config": {
+      "threshold": 2.0,
+      "max_lag": 100
+    }
+  }
+}

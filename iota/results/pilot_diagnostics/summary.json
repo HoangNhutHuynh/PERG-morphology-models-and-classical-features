@@ -1,0 +1,143 @@
+{
+  "n_records": 17,
+  "models": {
+    "identity": {
+      "mean_err": 1.1530351490769377,
+      "ratio_of_means_vs_identity": 1.0,
+      "ratio_ci95": [
+        1.0,
+        1.0
+      ],
+      "median_per_record_ratio": 1.0,
+      "share_records_ratio_below_1": 0.0,
+      "by_direction_phase": {
+        "LE->RE|1->2": 1.0,
+        "LE->RE|2->1": 1.0,
+        "RE->LE|1->2": 1.0,
+        "RE->LE|2->1": 1.0
+      }
+    },
+    "gain": {
+      "mean_err": 0.6893995579422554,
+      "ratio_of_means_vs_identity": 0.5978998632384748,
+      "ratio_ci95": [
+        0.4920394810248589,
+        0.7223254821150906
+      ],
+      "median_per_record_ratio": 0.8875697925951216,
+      "share_records_ratio_below_1": 0.7647058823529411,
+      "by_direction_phase": {
+        "LE->RE|1->2": 0.5553357311008675,
+        "LE->RE|2->1": 0.40682380624114745,
+        "RE->LE|1->2": 0.9443138613860581,
+        "RE->LE|2->1": 0.6995415044552796
+      }
+    },
+    "shift": {
+      "mean_err": 1.205135017342299,
+      "ratio_of_means_vs_identity": 1.045184978365204,
+      "ratio_ci95": [
+        0.9517310088714357,
+        1.1426941897884653
+      ],
+      "median_per_record_ratio": 0.9932655232842318,
+      "share_records_ratio_below_1": 0.5294117647058824,
+      "by_direction_phase": {
+        "LE->RE|1->2": 1.0772354821550345,
+        "LE->RE|2->1": 0.9583742839327531,
+        "RE->LE|1->2": 1.1111680409373377,
+        "RE->LE|2->1": 1.1174827318216138
+      }
+    },
+    "gain_shift": {
+      "mean_err": 0.7474598286655486,
+      "ratio_of_means_vs_identity": 0.6482541570948012,
+      "ratio_ci95": [
+        0.5199209799071858,
+        0.7985138655236547
+      ],
+      "median_per_record_ratio": 0.8466124949585501,
+      "share_records_ratio_below_1": 0.7647058823529411,
+      "by_direction_phase": {
+        "LE->RE|1->2": 0.576649529809307,
+        "LE->RE|2->1": 0.46465431220102876,
+        "RE->LE|1->2": 0.9877465991082244,
+        "RE->LE|2->1": 0.7793326931146849
+      }
+    },
+    "iota_gain": {
+      "mean_err": 1.7314228486708167,
+      "ratio_of_means_vs_identity": 1.5016219150447472,
+      "ratio_ci95": [
+        0.9582129316363863,
+        2.2558154233974332
+      ],
+      "median_per_record_ratio": 0.9054121925837486,
+      "share_records_ratio_below_1": 0.5882352941176471,
+      "by_direction_phase": {
+        "LE->RE|1->2": 2.723893795518651,
+        "LE->RE|2->1": 0.8149053634944304,
+        "RE->LE|1->2": 1.3757319726101713,
+        "RE->LE|2->1": 1.467459655912863
+      }
+    },
+    "iota_warp": {
+      "mean_err": 1.2477206045382059,
+      "ratio_of_means_vs_identity": 1.0821184467247755,
+      "ratio_ci95": [
+        0.971440262676332,
+        1.1802358586378092
+      ],
+      "median_per_record_ratio": 0.9902137364714869,
+      "share_records_ratio_below_1": 0.5882352941176471,
+      "by_direction_phase": {
+        "LE->RE|1->2": 0.9981208154356478,
+        "LE->RE|2->1": 1.0420562301000598,
+        "RE->LE|1->2": 1.2504276488544486,
+        "RE->LE|2->1": 1.10394145669193
+      }
+    },
+    "iota_full": {
+      "mean_err": 1.3059439609637842,
+      "ratio_of_means_vs_identity": 1.1326141809373786,
+      "ratio_ci95": [
+        0.8876976060980906,
+        1.377298254198543
+      ],
+      "median_per_record_ratio": 0.9901016584729971,
+      "share_records_ratio_below_1": 0.5294117647058824,
+      "by_direction_phase": {
+        "LE->RE|1->2": 1.0985728959296224,
+        "LE->RE|2->1": 0.8033176636397642,
+        "RE->LE|1->2": 1.514319931786205,
+        "RE->LE|2->1": 1.4762831739955238
+      }
+    }
+  },
+  "meta": {
+    "timestamp_utc": "2026-12-05T06:21:31.105322+00:00",
+    "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+    "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+    "git_commit": "d426f324f513630c9cc2ef3784f358f8c5ec6ce1",
+    "seed": 0,
+    "packages": {
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.7.2",
+      "torch": "not installed",
+      "sbi": "not installed",
+      "xgboost": "not installed"
+    },
+    "config": {
+      "M": 4,
+      "lambda_a": 0.01,
+      "lambda_b": 0.001,
+      "shift_grid_ms": [
+        -10,
+        10,
+        0.1
+      ]
+    }
+  }
+}

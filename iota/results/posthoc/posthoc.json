@@ -1,0 +1,394 @@
+{
+ "n_records": 291,
+ "n_patients": 269,
+ "n_pos": 73,
+ "prevalence": {
+  "low_snr": [
+   44,
+   123
+  ],
+  "high_snr": [
+   29,
+   168
+  ]
+ },
+ "pairwise_decomposition": {
+  "iota": {
+   "overall": 0.6307653638305895,
+   "cells": {
+    "pos_low|neg_low": {
+     "auroc": 0.5250287686996548,
+     "n_pairs": 3476
+    },
+    "pos_low|neg_high": {
+     "auroc": 0.9154676258992805,
+     "n_pairs": 6116
+    },
+    "pos_high|neg_low": {
+     "auroc": 0.13531209079004802,
+     "n_pairs": 2291
+    },
+    "pos_high|neg_high": {
+     "auroc": 0.5715703299429422,
+     "n_pairs": 4031
+    }
+   },
+   "within_stratum_pairs_auroc": 0.5500199813507393
+  },
+  "amp": {
+   "overall": 0.6444011562146539,
+   "cells": {
+    "pos_low|neg_low": {
+     "auroc": 0.5411392405063291,
+     "n_pairs": 3476
+    },
+    "pos_low|neg_high": {
+     "auroc": 0.9368868541530412,
+     "n_pairs": 6116
+    },
+    "pos_high|neg_low": {
+     "auroc": 0.12614578786556088,
+     "n_pairs": 2291
+    },
+    "pos_high|neg_high": {
+     "auroc": 0.5842222773505333,
+     "n_pairs": 4031
+    }
+   },
+   "within_stratum_pairs_auroc": 0.5642733448781138
+  },
+  "c1": {
+   "overall": 0.5909890662309916,
+   "cells": {
+    "pos_low|neg_low": {
+     "auroc": 0.49769850402761795,
+     "n_pairs": 3476
+    },
+    "pos_low|neg_high": {
+     "auroc": 0.8077174623937214,
+     "n_pairs": 6116
+    },
+    "pos_high|neg_low": {
+     "auroc": 0.2208642514185945,
+     "n_pairs": 2291
+    },
+    "pos_high|neg_high": {
+     "auroc": 0.5529645249317787,
+     "n_pairs": 4031
+    }
+   },
+   "within_stratum_pairs_auroc": 0.5273744505128547
+  },
+  "c2": {
+   "overall": 0.6049390473796656,
+   "cells": {
+    "pos_low|neg_low": {
+     "auroc": 0.5210011507479861,
+     "n_pairs": 3476
+    },
+    "pos_low|neg_high": {
+     "auroc": 0.7877697841726619,
+     "n_pairs": 6116
+    },
+    "pos_high|neg_low": {
+     "auroc": 0.2588389349628983,
+     "n_pairs": 2291
+    },
+    "pos_high|neg_high": {
+     "auroc": 0.5966261473579757,
+     "n_pairs": 4031
+    }
+   },
+   "within_stratum_pairs_auroc": 0.5616091647795391
+  },
+  "c3": {
+   "overall": 0.586150559256001,
+   "cells": {
+    "pos_low|neg_low": {
+     "auroc": 0.5529344073647872,
+     "n_pairs": 3476
+    },
+    "pos_low|neg_high": {
+     "auroc": 0.6545127534336167,
+     "n_pairs": 6116
+    },
+    "pos_high|neg_low": {
+     "auroc": 0.4818856394587516,
+     "n_pairs": 2291
+    },
+    "pos_high|neg_high": {
+     "auroc": 0.570329942942198,
+     "n_pairs": 4031
+    }
+   },
+   "within_stratum_pairs_auroc": 0.5622752098041828
+  },
+  "c4": {
+   "overall": 0.6612416739977377,
+   "cells": {
+    "pos_low|neg_low": {
+     "auroc": 0.5788262370540852,
+     "n_pairs": 3476
+    },
+    "pos_low|neg_high": {
+     "auroc": 0.7589928057553957,
+     "n_pairs": 6116
+    },
+    "pos_high|neg_low": {
+     "auroc": 0.5355739851593191,
+     "n_pairs": 2291
+    },
+    "pos_high|neg_high": {
+     "auroc": 0.6554204911932523,
+     "n_pairs": 4031
+    }
+   },
+   "within_stratum_pairs_auroc": 0.6199547089383243
+  },
+  "c5": {
+   "overall": 0.5727032801307025,
+   "cells": {
+    "pos_low|neg_low": {
+     "auroc": 0.3947065592635213,
+     "n_pairs": 3476
+    },
+    "pos_low|neg_high": {
+     "auroc": 0.7439502943100066,
+     "n_pairs": 6116
+    },
+    "pos_high|neg_low": {
+     "auroc": 0.2994325621999127,
+     "n_pairs": 2291
+    },
+    "pos_high|neg_high": {
+     "auroc": 0.6216819647730092,
+     "n_pairs": 4031
+    }
+   },
+   "within_stratum_pairs_auroc": 0.5165845211136273
+  },
+  "c6": {
+   "overall": 0.5582505969586528,
+   "cells": {
+    "pos_low|neg_low": {
+     "auroc": 0.5192750287686997,
+     "n_pairs": 3476
+    },
+    "pos_low|neg_high": {
+     "auroc": 0.670863309352518,
+     "n_pairs": 6116
+    },
+    "pos_high|neg_low": {
+     "auroc": 0.3714535137494544,
+     "n_pairs": 2291
+    },
+    "pos_high|neg_high": {
+     "auroc": 0.5271644753162987,
+     "n_pairs": 4031
+    }
+   },
+   "within_stratum_pairs_auroc": 0.5235113893699214
+  },
+  "snr": {
+   "overall": 0.5861505592560009,
+   "cells": {
+    "pos_low|neg_low": {
+     "auroc": 0.4194476409666283,
+     "n_pairs": 3476
+    },
+    "pos_low|neg_high": {
+     "auroc": 0.9519293655984303,
+     "n_pairs": 6116
+    },
+    "pos_high|neg_low": {
+     "auroc": 0.03579223046704496,
+     "n_pairs": 2291
+    },
+    "pos_high|neg_high": {
+     "auroc": 0.48772016869263213,
+     "n_pairs": 4031
+    }
+   },
+   "within_stratum_pairs_auroc": 0.45610763287598244
+  }
+ },
+ "subsets": {
+  "replicate_sigma_both_eyes": {
+   "n_records": 246,
+   "n_pos": 65,
+   "auroc": {
+    "iota": 0.6305992350191245,
+    "amp": 0.6353591160220995,
+    "c1": 0.5631109222269443,
+    "c2": 0.586995325116872,
+    "c3": 0.5722906927326816,
+    "c4": 0.6773480662983425,
+    "c5": 0.5867403314917127,
+    "c6": 0.5756906077348066,
+    "snr": 0.5749256268593286
+   },
+   "iota - amp": {
+    "diff": -0.004759881002974975,
+    "ci95": [
+     -0.06781509121061355,
+     0.05698394660894667
+    ]
+   }
+  },
+  "operator_converged": {
+   "n_records": 277,
+   "n_pos": 69,
+   "auroc": {
+    "iota": 0.6465997770345596,
+    "amp": 0.6587931995540691,
+    "c1": 0.5981047937569677,
+    "c2": 0.6178232998885173,
+    "c3": 0.5749721293199554,
+    "c4": 0.6580964325529542,
+    "c5": 0.5717670011148271,
+    "c6": 0.5790830546265329,
+    "snr": 0.5992892976588629
+   },
+   "iota - amp": {
+    "diff": -0.0121934225195095,
+    "ci95": [
+     -0.06957628020807385,
+     0.047020013676648854
+    ]
+   }
+  }
+ },
+ "calibration": {
+  "iota": {
+   "intercept_citl": -0.0012702952555246189,
+   "slope": 1.2240647166611185,
+   "brier": 0.1835592805833647
+  },
+  "amp": {
+   "intercept_citl": -0.005099176866822348,
+   "slope": 0.99877167074913,
+   "brier": 0.18041765320696146
+  },
+  "c1": {
+   "intercept_citl": 0.0014900466441375305,
+   "slope": 0.6538151969877465,
+   "brier": 0.18532043065363893
+  },
+  "c2": {
+   "intercept_citl": 0.03735435642025265,
+   "slope": 0.5207545374243057,
+   "brier": 0.1873447993779447
+  },
+  "c3": {
+   "intercept_citl": -0.5461495558170578,
+   "slope": 0.09890622400153906,
+   "brier": 0.23746541742359567
+  },
+  "c4": {
+   "intercept_citl": -0.13140141548660772,
+   "slope": 0.2418947434914983,
+   "brier": 0.2030316496029955
+  },
+  "c5": {
+   "intercept_citl": -0.015888239288017202,
+   "slope": 0.5444139363112426,
+   "brier": 0.1881601700841879
+  },
+  "c6": {
+   "intercept_citl": 0.001811158406117897,
+   "slope": 0.8539085458493634,
+   "brier": 0.18678606971700767
+  },
+  "snr": {
+   "intercept_citl": -0.0030982229465951003,
+   "slope": 0.7631513122848445,
+   "brier": 0.1862556932996602
+  }
+ },
+ "s3_joint": {
+  "per_task": {
+   "chorioretinopathy birdshot type": -0.1285460992907801,
+   "cone-rod dystrophy": 0.021276595744680882,
+   "inherited optic atrophy": 0.027659574468085202,
+   "macular dystrophy": 0.04521276595744683,
+   "retinitis pigmentosa": 0.005572441742654699,
+   "stargardt disease": -0.04986702127659581
+  },
+  "macro": -0.013115290442418048,
+  "leave_one_task_out": {
+   "chorioretinopathy birdshot type": 0.00997087132725436,
+   "cone-rod dystrophy": -0.019993667679837835,
+   "inherited optic atrophy": -0.0212702634245187,
+   "macular dystrophy": -0.024780901722391023,
+   "retinitis pigmentosa": -0.0168528368794326,
+   "stargardt disease": -0.005764944275582495
+  },
+  "macro_ci95_joint": [
+   -0.08192355150763025,
+   0.05643132850211451
+  ],
+  "n_boot_effective": 1997
+ },
+ "s3_counts": {
+  "chorioretinopathy birdshot type": {
+   "records": 106,
+   "patients": 96,
+   "pos": 12
+  },
+  "cone-rod dystrophy": {
+   "records": 108,
+   "patients": 103,
+   "pos": 14
+  },
+  "inherited optic atrophy": {
+   "records": 104,
+   "patients": 100,
+   "pos": 10
+  },
+  "macular dystrophy": {
+   "records": 126,
+   "patients": 120,
+   "pos": 32
+  },
+  "retinitis pigmentosa": {
+   "records": 136,
+   "patients": 130,
+   "pos": 42
+  },
+  "stargardt disease": {
+   "records": 110,
+   "patients": 105,
+   "pos": 16
+  }
+ },
+ "cohort_counts": {
+  "all": [
+   336,
+   304
+  ],
+  "primary": [
+   291,
+   269
+  ],
+  "one_vs_healthy_pool": [
+   308,
+   284
+  ]
+ },
+ "beam_pilot_fit": {
+  "abnormal": {
+   "n_eyes": 20,
+   "median_rmse_uV": 0.32070293676664363,
+   "median_rmse_over_noise_of_mean": 0.9372785464368936,
+   "median_noise_sd_of_mean_uV": 0.27674297261337044,
+   "rejected_records": 4
+  },
+  "normal": {
+   "n_eyes": 20,
+   "median_rmse_uV": 0.531816505702606,
+   "median_rmse_over_noise_of_mean": 1.742300821561354,
+   "median_noise_sd_of_mean_uV": 0.3686014834089619,
+   "rejected_records": 8
+  }
+ }
+}

@@ -2,52 +2,52 @@
   "values": {
     "T1_zero_ref": 0.0,
     "T2_swap_max_abs": 0.0,
-    "T3a_gain_objective_max_rel": 8.978809323692042e-16,
-    "T3b_gain_minimizer_max_abs": 2.4982054311253193e-06,
+    "T3a_gain_objective_max_rel": 8.978809323692038e-16,
+    "T3b_gain_minimizer_max_abs": 2.4574515548672626e-06,
     "T4_inverse_max_abs_uV": 0.005480632707642097,
     "T5": {
-      "corr": 0.981245193922179,
-      "rel_err": 0.22989519170913872,
-      "J_hat": 3.0554754956227824e-07,
-      "J_true": 1.0003262716215522e-06,
-      "data_hat": 3.542485745701736e-08,
-      "data_true": 7.195174691656968e-07,
-      "reg_share_hat": 0.8840610651017612,
+      "corr": 0.9812789863656018,
+      "rel_err": 0.2298816369015251,
+      "J_hat": 3.055500870285726e-07,
+      "J_true": 1.0003262716215524e-06,
+      "data_hat": 3.545708804294954e-08,
+      "data_true": 7.19517469165697e-07,
+      "reg_share_hat": 0.883956544120919,
       "n_at_bound": 0,
       "success": true
     },
-    "T6_info_a2_swap_max_abs": 0.014481753526527745,
+    "T6_info_a2_swap_max_abs": 0.014481672584101227,
     "T7_info_lambda_sweep": {
       "1e-06": {
-        "corr": 0.981245193922179,
-        "rel_err": 0.22989519170913872,
-        "reg_share_hat": 0.8840610651017612
+        "corr": 0.9812789863656018,
+        "rel_err": 0.2298816369015251,
+        "reg_share_hat": 0.883956544120919
       },
       "1e-05": {
-        "corr": 0.9727798216473456,
-        "rel_err": 0.26549500100775847,
-        "reg_share_hat": 0.9413185910752304
+        "corr": 0.9727656232455671,
+        "rel_err": 0.26554566159565374,
+        "reg_share_hat": 0.9411974986721958
       },
       "0.0001": {
-        "corr": 0.9132735534676028,
-        "rel_err": 0.42097136169193655,
-        "reg_share_hat": 0.886521784109924
+        "corr": 0.9132752674309021,
+        "rel_err": 0.42097000032426524,
+        "reg_share_hat": 0.886535292408292
       },
       "0.001": {
-        "corr": 0.7926735570587427,
-        "rel_err": 0.6081318181876423,
-        "reg_share_hat": 0.8548577861630313
+        "corr": 0.7926709039018062,
+        "rel_err": 0.6081348814209074,
+        "reg_share_hat": 0.8548563456894254
       },
       "0.01": {
-        "corr": 0.6812667682621848,
-        "rel_err": 0.7256950476368823,
-        "reg_share_hat": 0.817880197111471
+        "corr": 0.6812667689130895,
+        "rel_err": 0.725695047061278,
+        "reg_share_hat": 0.8178801980037409
       }
     },
     "T8_info_fullstep_bias": {
-      "corr": 0.936838190465102,
-      "rel_err": 0.3671214202855389,
-      "data_true": 1.9067337882402337e-05
+      "corr": 0.9370819671590279,
+      "rel_err": 0.3672735662084068,
+      "data_true": 1.906733788240234e-05
     }
   },
   "pass": {
@@ -75,19 +75,19 @@
     0.05353305122400911
   ],
   "meta": {
-    "timestamp_utc": "2026-11-30T08:12:15.086205+00:00",
-    "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
-    "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
-    "git_commit": "no git repo",
+    "timestamp_utc": "2026-11-23T10:43:53.951793+00:00",
+    "python": "3.12.9 (tags/v3.12.9:fdb8142, Feb  4 2025, 15:27:58) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "git_commit": "bf9590ae61aaedb3c2fa60711e877ae2ce3af378",
     "seed": 7,
     "packages": {
-      "numpy": "2.2.6",
+      "numpy": "2.4.6",
       "pandas": "2.3.3",
-      "scipy": "1.15.3",
-      "scikit-learn": "1.7.2",
-      "torch": "not installed",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "torch": "2.5.1+cu121",
       "sbi": "not installed",
-      "xgboost": "not installed"
+      "xgboost": "3.4.1"
     },
     "config": {
       "hp": {
